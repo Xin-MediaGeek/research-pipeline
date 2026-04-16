@@ -1,0 +1,6 @@
+﻿.env
+checkpoints/
+pdfs/
+__pycache__/
+*.pyc
+.streamlit/

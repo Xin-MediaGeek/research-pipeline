@@ -1,1 +1,8 @@
 streamlit
+anthropic
+openai
+requests
+PyMuPDF
+rispy
+python-dotenv
+pyyaml

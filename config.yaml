@@ -1,0 +1,53 @@
+# 模型配置
+models:
+  # 高频任务：文献相关性初筛、摘要分析、PDF证据提取
+  workhorse:
+    provider: deepseek
+    model: deepseek-chat
+    base_url: https://api.deepseek.com
+    max_tokens: 4096
+    temperature: 0.3
+
+  # 核心推理任务：逻辑链生成、证据汇总评估、报告生成
+  reasoning:
+    provider: deepseek
+    model: deepseek-chat
+    base_url: https://api.deepseek.com
+    max_tokens: 8192
+    temperature: 0.5
+
+# 学术数据库配置
+databases:
+  semantic_scholar:
+    enabled: true
+    base_url: https://api.semanticscholar.org/graph/v1
+    max_results_per_query: 50
+    rate_limit_per_second: 1
+
+  pubmed:
+    enabled: true
+    base_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils
+    max_results_per_query: 50
+
+  eric:
+    enabled: true
+    base_url: https://api.ies.ed.gov/eric/
+    max_results_per_query: 50
+
+  ieee_xplore:
+    enabled: false  # 需要申请API Key后改为true
+    base_url: https://ieeexploreapi.ieee.org/api/v1
+    max_results_per_query: 50
+
+# 路径配置
+paths:
+  vault: ./vault
+  checkpoints: ./checkpoints
+  pdfs: ./pdfs
+  output: ./output
+  prompts: ./prompts
+  ris_import: ./ris_import
+
+# 去重配置
+dedup:
+  title_similarity_threshold: 0.9
