@@ -1,0 +1,1136 @@
+{
+  "nodes": [
+    {
+      "id": "29dce0249c6f4398",
+      "type": "group",
+      "x": 40,
+      "y": 40,
+      "width": 400,
+      "height": 3680,
+      "label": "方面 A: 感觉冲突理论对预期性线索的预测\n\"根据感觉冲突理论，在运动发生前提供与预期运动一致的感觉线索，可降低前庭信号与视觉信号之间的不匹配程度\""
+    },
+    {
+      "id": "a2bdefbaf06b4b2a",
+      "type": "file",
+      "file": "素材文档/Aalim_Makani_-_The_presence_of_an_avatar_can_reduce_cybersickness_in_Virtual_Reality_[2024].md",
+      "x": 80,
+      "y": 80,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "104cc14f19b04d77",
+      "type": "text",
+      "x": 80,
+      "y": 184,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确引用了感觉冲突理论作为晕动症的主要解释，指出感觉信息不一致是致病原因。这为命题中“降低不匹配程度可缓解症状”的逻辑提供了间接的理论基础，但文献本身并未直接讨论或验证“提供预期性感觉线索”这一具"
+    },
+    {
+      "id": "3f2748ead8284383",
+      "type": "file",
+      "file": "素材文档/Ashutosh_Singla_-_A_Literature_Review_of_Factors_Influencing_Cybersickness_in_360°_Video_Experiences_[2025].md",
+      "x": 80,
+      "y": 260,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "84440e18b4f341b2",
+      "type": "text",
+      "x": 80,
+      "y": 364,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献未提及感觉冲突理论，也未讨论在运动前提供预期性感觉线索以降低感觉不匹配的理论依据。文献主要关注360°视频中诱发晕动症的技术、内容、人类和体验相关因素，未涉及该理论预测。"
+    },
+    {
+      "id": "c19c6d68219d4581",
+      "type": "file",
+      "file": "素材文档/Eunhee_Chang_-_Virtual_Reality_Sickness_A_Review_of_Causes_and_Measurements_[2020].md",
+      "x": 80,
+      "y": 440,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "c110bd49748e4d42",
+      "type": "text",
+      "x": 80,
+      "y": 544,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容主要综述了VR晕动症的成因、测量方法和缓解策略，但未提及感觉冲突理论，也未讨论预期性感觉线索如何降低前庭与视觉信号不匹配的具体理论机制。"
+    },
+    {
+      "id": "c68512580b614d18",
+      "type": "file",
+      "file": "素材文档/Virtual_reality_sickness_questionnaire_(VRSQ)_Motion_sickness_measurement.md",
+      "x": 80,
+      "y": 620,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "0240fa6543c14724",
+      "type": "text",
+      "x": 80,
+      "y": 724,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容主要为参考文献列表和部分章节标题，未包含任何关于感觉冲突理论及其对预期性线索预测的论述或实证研究。"
+    },
+    {
+      "id": "a4eff69b26384f7b",
+      "type": "file",
+      "file": "素材文档/Fei_Wu_-_Asymmetric_Lateral_Field-of-View_Restriction_to_Mitigate_Cybersickness_During_Virtual_Turns_[2022].md",
+      "x": 80,
+      "y": 800,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "f84fa6fe411e46e3",
+      "type": "text",
+      "x": 80,
+      "y": 904,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在相关工作中明确引用了感觉冲突理论，指出晕动症是由当前感觉输入与基于先前经验的预期感觉输入之间的不匹配引起的。这为“提供与预期一致的感觉线索可以降低不匹配”这一逻辑提供了理论基础。然而，文献本身并"
+    },
+    {
+      "id": "72aa8898b41e45c0",
+      "type": "file",
+      "file": "素材文档/kuiper-et-al-2019-knowing-what-s-coming-unpredictable-motion-causes-more-motion-sickness.md",
+      "x": 80,
+      "y": 980,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "f2e601754d14455c",
+      "type": "text",
+      "x": 80,
+      "y": 1084,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献未直接引用感觉冲突理论，但通过引用前人研究，间接支持了“运动预期影响晕动症程度”这一核心观点。这为“提供与预期一致的感觉线索可降低感觉冲突”的命题提供了间接的理论依据。"
+    },
+    {
+      "id": "60f72351156b48ed",
+      "type": "file",
+      "file": "素材文档/s41526-025-00478-9.md",
+      "x": 80,
+      "y": 1160,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "28f65393ba154ba3",
+      "type": "text",
+      "x": 80,
+      "y": 1264,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:5] direct_support — 文献在讨论部分明确将预期性视觉线索的缓解效果置于感觉冲突理论的框架下进行解释。它指出，提供关于即将发生的运动的真实视觉信息，有助于大脑对未来传入的感觉运动信息形成更准确的预期。这直接支持了命题中关于预"
+    },
+    {
+      "id": "8dd91bd7ce9041a3",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 1340,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "3d1f643977774f7c",
+      "type": "text",
+      "x": 80,
+      "y": 1444,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容仅为参考文献列表，未包含任何正文或理论阐述。无法从参考文献列表中提取关于感觉冲突理论如何预测预期性线索的原文句子。"
+    },
+    {
+      "id": "6b0f5091fc5545d1",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_The_(in)effectiveness_of_anticipatory_vibrotactile_cues_in_mitigating_motion_sickness_[2023].md",
+      "x": 80,
+      "y": 1520,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "6fe3a5e5217840c1",
+      "type": "text",
+      "x": 80,
+      "y": 1624,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:5] direct_support — 原文直接引用了神经不匹配理论（即感觉冲突理论），并明确指出改善对运动的预期（expectations）是缓解晕动症的一种方式。这为“提供与预期一致的感觉线索可降低不匹配”这一命题提供了直接的理论支持。"
+    },
+    {
+      "id": "cbf91ec76a574243",
+      "type": "file",
+      "file": "素材文档/xin-et-al-2025-effects-of-auditory-anticipatory-cues-and-lead-time-on-visually-induced-motion-sickness.md",
+      "x": 80,
+      "y": 1700,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "cc31491081c2476c",
+      "type": "text",
+      "x": 80,
+      "y": 1804,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确阐述了感觉冲突理论的核心，即运动病源于实际感觉输入与中枢神经系统建立的预期运动内部模型之间的不匹配。讨论部分进一步指出，预期性听觉线索通过提供运动的前置信息，帮助大脑为视觉与前庭输入之间的冲突"
+    },
+    {
+      "id": "300b26299aab45c2",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 1880,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "5b51ff0355b542c0",
+      "type": "text",
+      "x": 80,
+      "y": 1984,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:5] direct_support — 文献引用了Reason和Oman的经典感觉冲突/神经不匹配理论模型，并有一篇专门讨论预测性运动线索设计的文章，这直接为命题提供了理论基础。"
+    },
+    {
+      "id": "a24220d2ab8e4d0a",
+      "type": "file",
+      "file": "素材文档/B._Keshavarz_-_Demonstrating_the_Potential_for_Dynamic_Auditory_Stimulation_to_Contribute_to_Motion_Sickness_[2014].md",
+      "x": 80,
+      "y": 2060,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "e7d94b4255844f87",
+      "type": "text",
+      "x": 80,
+      "y": 2164,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在引言部分明确阐述了感觉冲突理论的核心观点，即感觉不匹配会导致晕动症。这为命题中‘提供一致线索可降低不匹配’的逻辑提供了理论基础。然而，文献本身并未直接研究或讨论‘在运动发生前提供预期性线索’这一"
+    },
+    {
+      "id": "2bcc054423b4424f",
+      "type": "file",
+      "file": "素材文档/Combined_effects_of_auditory_and_visual_cues_on_the_perception_of_vection.md",
+      "x": 80,
+      "y": 2240,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "fee99b0cc5a949f1",
+      "type": "text",
+      "x": 80,
+      "y": 2344,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献全文未提及感觉冲突理论（Sensory Conflict Theory），也未讨论在运动前提供预期性感觉线索对降低感觉不匹配的作用。文献主要研究多感官线索对运动错觉（vection）的影响，而非晕"
+    },
+    {
+      "id": "111ddf2b120c4744",
+      "type": "file",
+      "file": "素材文档/Auditorily-induced_illusory_self-motion_A_review.md",
+      "x": 80,
+      "y": 2420,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "8b3096d94c314ff1",
+      "type": "text",
+      "x": 80,
+      "y": 2524,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 引言章节未提及感觉冲突理论，也未讨论在运动前提供预期感觉线索以降低前庭-视觉不匹配的具体理论机制。文本主要关注听觉诱导的自身运动错觉及其与其他感官的交互，未涉及该理论命题。"
+    },
+    {
+      "id": "ed5a58186d3d4587",
+      "type": "file",
+      "file": "素材文档/Effects_of_increasing_visual_load_on_aurally_and_visually_guided_target.md",
+      "x": 80,
+      "y": 2600,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "bb786764edf04a79",
+      "type": "text",
+      "x": 80,
+      "y": 2704,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献全文未提及感觉冲突理论、前庭信号、视觉信号不匹配或晕动症。研究焦点是视觉负荷下视听线索对目标获取任务绩效的影响，与所给命题的理论背景和具体机制无关。"
+    },
+    {
+      "id": "ed68f2a7c3ec44f3",
+      "type": "file",
+      "file": "素材文档/Alexandra_Voinescu_-_Exploring_Attention_in_VR_Effects_of_Visual_and_Auditory_Modalities_[2020].md",
+      "x": 80,
+      "y": 2780,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "5c964f53168c4d67",
+      "type": "text",
+      "x": 80,
+      "y": 2884,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献全文未提及感觉冲突理论，也未讨论在运动前提供预期感觉线索对前庭-视觉信号匹配的影响。文献主要研究VR中视听刺激对持续性注意的影响，与晕动症的感觉冲突理论无关。"
+    },
+    {
+      "id": "7ca3a6fbe4d94585",
+      "type": "file",
+      "file": "素材文档/Guy_Gingras_-_The_Differing_Impact_of_Multisensory_and_Unisensory_Integration_on_Behavior_[2009].md",
+      "x": 80,
+      "y": 2960,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "75a351cd970040b1",
+      "type": "text",
+      "x": 80,
+      "y": 3064,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献主要研究多感觉整合与单感觉整合在行为表现上的差异，聚焦于视觉和听觉刺激的整合如何影响定位行为。全文未提及感觉冲突理论、前庭信号、视觉信号不匹配或预期性感觉线索在缓解晕动症中的作用。"
+    },
+    {
+      "id": "2636d76e09e04b7d",
+      "type": "file",
+      "file": "素材文档/Cross-Domain_Analysis_of_Cybersickness_and_Motion_Sickness_Mitigation_Strategies.md",
+      "x": 80,
+      "y": 3140,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "4f62009baf3843b2",
+      "type": "text",
+      "x": 80,
+      "y": 3244,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容（如参考文献列表和标题）中，没有直接讨论感觉冲突理论或该理论对预期性线索的具体预测。所有文献标题均聚焦于具体的缓解方法或效果评估，未涉及理论基础的阐述。"
+    },
+    {
+      "id": "2f7b002976cc4e07",
+      "type": "file",
+      "file": "素材文档/The_Effects_of_Auditory_Visual_and_Cognitive_Distractions_on_Cybersickness_in_Virtual_Reality.md",
+      "x": 80,
+      "y": 3320,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "0f5543d79b604ad0",
+      "type": "text",
+      "x": 80,
+      "y": 3424,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容仅包含参考文献列表，没有提供任何章节的正文文本。因此，无法从文本中提取与感觉冲突理论及其对预期性线索预测相关的任何证据。"
+    },
+    {
+      "id": "d62ebd6c57364c5b",
+      "type": "file",
+      "file": "素材文档/Katharina_Margareta_Theresa_Pöhlmann_-_You_spin_me_right_round,_baby,_right_round_Examining_the_Impact_of_Multi-Sensory_Self-Motio.md",
+      "x": 80,
+      "y": 3500,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "19593d6d2af0482b",
+      "type": "text",
+      "x": 80,
+      "y": 3604,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确引用了感觉冲突理论作为晕动症的主要原因，并基于此理论提出，提供与物理运动一致的感觉线索（如视觉）可以减少感觉冲突。这间接支持了命题，但文献未直接讨论“运动发生前”的预期性线索，而是讨论与当前运"
+    },
+    {
+      "id": "74bc6d5e59564970",
+      "type": "group",
+      "x": 40,
+      "y": 3770,
+      "width": 400,
+      "height": 3680,
+      "label": "方面 B: 预期性视觉线索的缓解效果证据\n\"在 VR 运动任务中，提供与即将发生的运动方向或幅度相对应的视觉参考信息，可有效降低晕动症症状评分\""
+    },
+    {
+      "id": "d9eb9f7537244100",
+      "type": "file",
+      "file": "素材文档/Aalim_Makani_-_The_presence_of_an_avatar_can_reduce_cybersickness_in_Virtual_Reality_[2024].md",
+      "x": 80,
+      "y": 3810,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "7f51cbfa357e4d1d",
+      "type": "text",
+      "x": 80,
+      "y": 3914,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要研究虚拟化身（avatar）对晕动症和临场感的影响，发现化身能降低晕动症严重程度。然而，它并未探讨任何形式的“预期性视觉线索”（如与运动方向/幅度对应的视觉参考信息）作为干预手段。因此，该命题"
+    },
+    {
+      "id": "e7f3641b4753401c",
+      "type": "file",
+      "file": "素材文档/Ashutosh_Singla_-_A_Literature_Review_of_Factors_Influencing_Cybersickness_in_360°_Video_Experiences_[2025].md",
+      "x": 80,
+      "y": 3990,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "506ab105fc2a4506",
+      "type": "text",
+      "x": 80,
+      "y": 4094,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献未讨论在VR或360°视频中提供预期性视觉线索（如运动方向或幅度的视觉参考信息）对缓解晕动症的效果。文献提及相机运动、物体运动等会加剧症状，但未涉及主动提供预期性视觉线索作为缓解措施。"
+    },
+    {
+      "id": "9b45efe7c98f4e32",
+      "type": "file",
+      "file": "素材文档/Eunhee_Chang_-_Virtual_Reality_Sickness_A_Review_of_Causes_and_Measurements_[2020].md",
+      "x": 80,
+      "y": 4170,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "90367680f3d34332",
+      "type": "text",
+      "x": 80,
+      "y": 4274,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献章节讨论了多种缓解VR晕动症的方法（如调整FOV），但未具体提及或引用关于提供与即将发生的运动方向或幅度相对应的视觉参考信息（即预期性视觉线索）的研究。"
+    },
+    {
+      "id": "0073e27840524f2a",
+      "type": "file",
+      "file": "素材文档/Virtual_reality_sickness_questionnaire_(VRSQ)_Motion_sickness_measurement.md",
+      "x": 80,
+      "y": 4350,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "5cf5063659c346cf",
+      "type": "text",
+      "x": 80,
+      "y": 4454,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容未包含任何关于预期性视觉线索（如视觉参考信息）对缓解VR晕动症效果的实验研究、数据或讨论。"
+    },
+    {
+      "id": "b8b761f02f5f4454",
+      "type": "file",
+      "file": "素材文档/Fei_Wu_-_Asymmetric_Lateral_Field-of-View_Restriction_to_Mitigate_Cybersickness_During_Virtual_Turns_[2022].md",
+      "x": 80,
+      "y": 4530,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "29cf681b25a047cd",
+      "type": "text",
+      "x": 80,
+      "y": 4634,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献的核心研究是评估一种不对称的侧边视野限制器（side restrictor）。该技术在虚拟转弯时，通过不对称地遮蔽视野一侧（即转弯方向的对侧），从而在转弯方向上保留了清晰的视觉路径信息。研究结果表"
+    },
+    {
+      "id": "9a38685a7ec54ac4",
+      "type": "file",
+      "file": "素材文档/kuiper-et-al-2019-knowing-what-s-coming-unpredictable-motion-causes-more-motion-sickness.md",
+      "x": 80,
+      "y": 4710,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "96193e7003404274",
+      "type": "text",
+      "x": 80,
+      "y": 4814,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在讨论部分引用了Feenstra等人的研究，该研究直接表明提供关于即将发生运动的额外视觉信息可以显著降低（减少一半）晕动症评分。这为预期性视觉线索的缓解效果提供了间接但有力的实证证据。"
+    },
+    {
+      "id": "d4a12860828b4cbe",
+      "type": "file",
+      "file": "素材文档/s41526-025-00478-9.md",
+      "x": 80,
+      "y": 4890,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "85ebe087263647db",
+      "type": "text",
+      "x": 80,
+      "y": 4994,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献在结果和讨论部分提供了明确的实证证据，表明提供预期性视觉线索能显著降低胃肠道症状的进展，并使症状评分曲线保持平稳。研究结论明确指出预期性线索能有效减少恶心及其相关症状的发生和进展。这些发现直接支持"
+    },
+    {
+      "id": "54996ba247ba473a",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 5070,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "ef31c611159e4086",
+      "type": "text",
+      "x": 80,
+      "y": 5174,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容仅为参考文献列表，未包含任何实证研究结果或讨论。无法从参考文献列表中提取关于预期性视觉线索在VR中缓解效果的原文句子。"
+    },
+    {
+      "id": "5f222b688fbd4ef7",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_The_(in)effectiveness_of_anticipatory_vibrotactile_cues_in_mitigating_motion_sickness_[2023].md",
+      "x": 80,
+      "y": 5250,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "e9092ac9aa074dc6",
+      "type": "text",
+      "x": 80,
+      "y": 5354,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在引言中综述了现有研究，指出通过视觉（vision）提供预期性线索是缓解晕动症的一种有前景的方法，并引用了相关文献。这间接支持了视觉线索有效的命题，但本文本身并未提供新的实证证据，而是引用了其他研"
+    },
+    {
+      "id": "e1a897bee1ee47f0",
+      "type": "file",
+      "file": "素材文档/xin-et-al-2025-effects-of-auditory-anticipatory-cues-and-lead-time-on-visually-induced-motion-sickness.md",
+      "x": 80,
+      "y": 5430,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "5caf8d7832214907",
+      "type": "text",
+      "x": 80,
+      "y": 5534,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献的研究焦点是预期性听觉线索（语音与非语音）及其前导时间对视觉诱发晕动症的影响。全文未涉及或测试任何预期性视觉线索的缓解效果。引言部分提到视觉线索是缓解运动病的主要方法，但指出其可能增加认知负荷和"
+    },
+    {
+      "id": "4fa7b4a85cc64e02",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 5610,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "4cceff1284b54784",
+      "type": "text",
+      "x": 80,
+      "y": 5714,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献引用了多篇实证研究，涉及视觉显示、环境光线索和外围视觉前馈系统，这些研究直接测试了预期性视觉线索在对抗晕动症（包括晕机、晕车）中的缓解效果。"
+    },
+    {
+      "id": "190430e1793d4866",
+      "type": "file",
+      "file": "素材文档/B._Keshavarz_-_Demonstrating_the_Potential_for_Dynamic_Auditory_Stimulation_to_Contribute_to_Motion_Sickness_[2014].md",
+      "x": 80,
+      "y": 5790,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "828cfc55bdba46c1",
+      "type": "text",
+      "x": 80,
+      "y": 5894,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 本研究探讨了视觉刺激（单独或与听觉结合）对诱发晕动症的作用，但并未涉及‘提供与即将发生的运动相对应的视觉参考信息’作为一种缓解策略。研究中的视觉刺激是持续旋转的虚拟场景，其目的是诱发而非缓解症状。因此"
+    },
+    {
+      "id": "867280e5f5ea473e",
+      "type": "file",
+      "file": "素材文档/Combined_effects_of_auditory_and_visual_cues_on_the_perception_of_vection.md",
+      "x": 80,
+      "y": 5970,
+      "width": 320,
+      "height": 100,
+      "color": "2"
+    },
+    {
+      "id": "704559ee5fe04481",
+      "type": "text",
+      "x": 80,
+      "y": 6074,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:1] contradictory — 文献研究了视觉和听觉线索对运动错觉和晕动症的影响，但结果表明，在包含视觉线索的试验中，运动速度（可视为一种视觉运动幅度信息）和声音线索的存在并未对晕动症评分（FMS scores）产生显著影响。这直接"
+    },
+    {
+      "id": "89f55ca9a91e4902",
+      "type": "file",
+      "file": "素材文档/Auditorily-induced_illusory_self-motion_A_review.md",
+      "x": 80,
+      "y": 6150,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "88b2d25725f643a9",
+      "type": "text",
+      "x": 80,
+      "y": 6254,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 引言章节未讨论虚拟现实（VR）环境、晕动症症状评分，也未提及提供预期性视觉参考信息以缓解晕动症的具体证据。文本聚焦于自身运动错觉的感官诱导，特别是听觉线索，未涉及视觉线索对晕动症的缓解效果。"
+    },
+    {
+      "id": "1cdff23c051a4cec",
+      "type": "file",
+      "file": "素材文档/Effects_of_increasing_visual_load_on_aurally_and_visually_guided_target.md",
+      "x": 80,
+      "y": 6330,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "2c6a0e50692249b4",
+      "type": "text",
+      "x": 80,
+      "y": 6434,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献研究了视觉线索（3D更新箭头）对目标获取时间的影响，但未涉及任何VR运动任务、运动方向/幅度线索，也未测量或提及晕动症症状评分。研究目的和测量指标与命题不符。"
+    },
+    {
+      "id": "26eff6173ba04088",
+      "type": "file",
+      "file": "素材文档/Alexandra_Voinescu_-_Exploring_Attention_in_VR_Effects_of_Visual_and_Auditory_Modalities_[2020].md",
+      "x": 80,
+      "y": 6510,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "310b4abc37a646d0",
+      "type": "text",
+      "x": 80,
+      "y": 6614,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献未研究VR运动任务或提供预期性视觉参考信息。它使用静态的虚拟水族馆环境进行注意力测试，测量了模拟器病（SSQ），但未探讨任何旨在缓解晕动症的视觉线索干预措施。"
+    },
+    {
+      "id": "b258aa10f050474f",
+      "type": "file",
+      "file": "素材文档/Guy_Gingras_-_The_Differing_Impact_of_Multisensory_and_Unisensory_Integration_on_Behavior_[2009].md",
+      "x": 80,
+      "y": 6690,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "dbdf5d03866a48cf",
+      "type": "text",
+      "x": 80,
+      "y": 6794,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献研究的是动物在静态环境中对视觉和听觉刺激的定位任务，探讨的是多感觉整合的神经和行为基础。全文未涉及虚拟现实（VR）、运动任务、预期性视觉线索或晕动症症状评分。"
+    },
+    {
+      "id": "db14b41830134027",
+      "type": "file",
+      "file": "素材文档/Cross-Domain_Analysis_of_Cybersickness_and_Motion_Sickness_Mitigation_Strategies.md",
+      "x": 80,
+      "y": 6870,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "e2c47797c0fb41f3",
+      "type": "text",
+      "x": 80,
+      "y": 6974,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献[6]和[14]的标题直接表明其研究内容是关于使用视觉引导或轨迹信息来减少VR或晕动症，这与提供预期性视觉参考信息以缓解症状的命题高度一致。这些标题暗示了实证研究的存在，提供了直接支持。"
+    },
+    {
+      "id": "32c8414abbf3436a",
+      "type": "file",
+      "file": "素材文档/The_Effects_of_Auditory_Visual_and_Cognitive_Distractions_on_Cybersickness_in_Virtual_Reality.md",
+      "x": 80,
+      "y": 7050,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "07f68cc999a54687",
+      "type": "text",
+      "x": 80,
+      "y": 7154,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容仅包含参考文献列表，没有提供任何章节的正文文本。因此，无法从文本中提取与预期性视觉线索缓解效果相关的任何证据。"
+    },
+    {
+      "id": "413f060849404d6d",
+      "type": "file",
+      "file": "素材文档/Katharina_Margareta_Theresa_Pöhlmann_-_You_spin_me_right_round,_baby,_right_round_Examining_the_Impact_of_Multi-Sensory_Self-Motio.md",
+      "x": 80,
+      "y": 7230,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "f33dde8b1f19429b",
+      "type": "text",
+      "x": 80,
+      "y": 7334,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献通过实验直接验证了视觉线索的缓解效果。研究结果表明，与物理旋转一致的视觉背景运动（即预期性视觉线索）能有效降低晕动症症状评分（MISC和SSQ），这为命题提供了实证支持。"
+    },
+    {
+      "id": "43b497ee12264d02",
+      "type": "group",
+      "x": 40,
+      "y": 7500,
+      "width": 400,
+      "height": 3680,
+      "label": "方面 C: 预期性听觉线索的缓解效果证据\n\"提供与 VR 运动参数相对应的空间化音频线索，可为感觉预期提供补偿信号，从而降低晕动症发生程度\""
+    },
+    {
+      "id": "f07c89172c8d4ef2",
+      "type": "file",
+      "file": "素材文档/Aalim_Makani_-_The_presence_of_an_avatar_can_reduce_cybersickness_in_Virtual_Reality_[2024].md",
+      "x": 80,
+      "y": 7540,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "24e211abe5484457",
+      "type": "text",
+      "x": 80,
+      "y": 7644,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献的研究焦点是视觉化身和临场感，全文未提及任何关于听觉线索、空间化音频或利用声音提供预期性补偿信号的内容。因此，该命题在本文献中完全没有被讨论。"
+    },
+    {
+      "id": "64d23c5e3e644c3d",
+      "type": "file",
+      "file": "素材文档/Ashutosh_Singla_-_A_Literature_Review_of_Factors_Influencing_Cybersickness_in_360°_Video_Experiences_[2025].md",
+      "x": 80,
+      "y": 7720,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "bf7ee13ea166494b",
+      "type": "text",
+      "x": 80,
+      "y": 7824,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献未讨论提供与运动参数相对应的空间化音频线索对缓解晕动症的效果。文献在“体验相关因素”中提到了视听质量与晕动症存在负相关，但这是关于整体质量的影响，而非特指预期性音频线索作为补偿信号。"
+    },
+    {
+      "id": "d58df144f91b4e18",
+      "type": "file",
+      "file": "素材文档/Eunhee_Chang_-_Virtual_Reality_Sickness_A_Review_of_Causes_and_Measurements_[2020].md",
+      "x": 80,
+      "y": 7900,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "b36543409631426b",
+      "type": "text",
+      "x": 80,
+      "y": 8004,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献章节提到了使用额外模态（如音乐、气流）来缓解晕动症，但未具体讨论或引用关于提供与VR运动参数相对应的空间化音频线索作为预期性补偿信号的研究。"
+    },
+    {
+      "id": "1fb689261cda4fab",
+      "type": "file",
+      "file": "素材文档/Virtual_reality_sickness_questionnaire_(VRSQ)_Motion_sickness_measurement.md",
+      "x": 80,
+      "y": 8080,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "c4124712fd5f4387",
+      "type": "text",
+      "x": 80,
+      "y": 8184,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容未包含任何关于空间化音频线索或听觉线索对缓解VR晕动症效果的实验研究、数据或理论讨论。"
+    },
+    {
+      "id": "7bb3a2a535804c83",
+      "type": "file",
+      "file": "素材文档/Fei_Wu_-_Asymmetric_Lateral_Field-of-View_Restriction_to_Mitigate_Cybersickness_During_Virtual_Turns_[2022].md",
+      "x": 80,
+      "y": 8260,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "cf5f6f68b9df4aee",
+      "type": "text",
+      "x": 80,
+      "y": 8364,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 整篇文献的研究焦点是完全基于视觉的视野限制（FOV restriction）技术，特别是对称和不对称的视觉遮蔽方法。文中没有提及任何关于听觉线索、空间化音频或利用声音来缓解晕动症的内容。因此，该方面在"
+    },
+    {
+      "id": "a36270f2bb734a86",
+      "type": "file",
+      "file": "素材文档/kuiper-et-al-2019-knowing-what-s-coming-unpredictable-motion-causes-more-motion-sickness.md",
+      "x": 80,
+      "y": 8440,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "c664f4157fd44e8e",
+      "type": "text",
+      "x": 80,
+      "y": 8544,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 本文献主要研究物理运动（非VR）的可预测性对晕动症的影响，并讨论了视觉线索的作用。全文未提及任何关于听觉线索、空间化音频或利用听觉进行感觉预期补偿的内容。因此，该命题在本文献中未被涉及。"
+    },
+    {
+      "id": "4bdf74a3d662490b",
+      "type": "file",
+      "file": "素材文档/s41526-025-00478-9.md",
+      "x": 80,
+      "y": 8620,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "84b96e5c12404ef9",
+      "type": "text",
+      "x": 80,
+      "y": 8724,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献中研究的干预措施明确为“视觉预期性线索”和“主动姿势控制”，未提及任何关于听觉线索或空间化音频的实验或讨论。所有与预期性线索相关的证据均指向视觉信息。因此，该命题在本文献中未被涉及。"
+    },
+    {
+      "id": "4c9c2f7c48534c41",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 8800,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "419fd3e16e6b482b",
+      "type": "text",
+      "x": 80,
+      "y": 8904,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容仅为参考文献列表，未包含任何关于听觉线索的讨论或研究。无法从参考文献列表中提取关于预期性听觉线索缓解效果的原文句子。"
+    },
+    {
+      "id": "aa3315b7dc8447ff",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_The_(in)effectiveness_of_anticipatory_vibrotactile_cues_in_mitigating_motion_sickness_[2023].md",
+      "x": 80,
+      "y": 8980,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "5821942b7ac94a2a",
+      "type": "text",
+      "x": 80,
+      "y": 9084,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 与方面B类似，文献在引言中综述指出，通过声音（sound）提供预期性线索也是缓解晕动症的一种有前景的方法，并引用了相关文献。这间接支持了听觉线索有效的命题，但本文本身并未提供新的关于听觉线索的实证证据"
+    },
+    {
+      "id": "d407d6c54c5540f1",
+      "type": "file",
+      "file": "素材文档/xin-et-al-2025-effects-of-auditory-anticipatory-cues-and-lead-time-on-visually-induced-motion-sickness.md",
+      "x": 80,
+      "y": 9160,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "7f052ce6ee714ed2",
+      "type": "text",
+      "x": 80,
+      "y": 9264,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献通过实证研究直接支持了该命题。研究结果表明，非语音听觉线索（如发动机声、转向提示音）能显著降低视觉诱发晕动症的SSQ评分。讨论部分进一步解释，这些线索通过提供运动的提前信息，帮助大脑准备应对感觉冲"
+    },
+    {
+      "id": "8db4ce2f426d4fc9",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 9340,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "91c00b450c11496a",
+      "type": "text",
+      "x": 80,
+      "y": 9444,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献明确引用了两篇专门研究预期性音频线索缓解晕动症的实证文章，标题和内容直接支持了命题中关于听觉线索提供补偿信号并降低症状的观点。"
+    },
+    {
+      "id": "2fcfa809fd4849d0",
+      "type": "file",
+      "file": "素材文档/B._Keshavarz_-_Demonstrating_the_Potential_for_Dynamic_Auditory_Stimulation_to_Contribute_to_Motion_Sickness_[2014].md",
+      "x": 80,
+      "y": 9520,
+      "width": 320,
+      "height": 100,
+      "color": "2"
+    },
+    {
+      "id": "1c0f22c2bb224f5d",
+      "type": "text",
+      "x": 80,
+      "y": 9624,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:1] contradictory — 文献的核心发现之一是，在视觉刺激基础上添加与运动参数相对应的听觉线索，并未改变晕动症的严重程度或发作时间。这与命题中‘可降低晕动症发生程度’的预期效果直接矛盾。文献甚至发现纯听觉刺激在特定情况下能诱发"
+    },
+    {
+      "id": "26c2b033c45744a2",
+      "type": "file",
+      "file": "素材文档/Combined_effects_of_auditory_and_visual_cues_on_the_perception_of_vection.md",
+      "x": 80,
+      "y": 9700,
+      "width": 320,
+      "height": 100,
+      "color": "2"
+    },
+    {
+      "id": "1e3f4d2a8024490c",
+      "type": "text",
+      "x": 80,
+      "y": 9804,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:1] contradictory — 文献结果明确显示，在纯听觉条件下，增加声源数量（即提供更丰富的空间化音频线索）反而显著增加了晕动症评分。此外，讨论部分总结指出，听觉线索的加入并未影响晕动症。这些发现与命题所声称的“降低晕动症”效果完"
+    },
+    {
+      "id": "7e320c1880074ddc",
+      "type": "file",
+      "file": "素材文档/Auditorily-induced_illusory_self-motion_A_review.md",
+      "x": 80,
+      "y": 9880,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "e645fc227b2f47a5",
+      "type": "text",
+      "x": 80,
+      "y": 9984,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文本指出听觉线索可以诱导自身运动错觉（AIV），这间接表明听觉线索能提供关于运动的感官信息。虽然未直接提及“VR运动参数”、“感觉预期补偿”或“降低晕动症”，但AIV的存在暗示听觉线索可能影响运动感知"
+    },
+    {
+      "id": "e93e54d1799c4a62",
+      "type": "file",
+      "file": "素材文档/Effects_of_increasing_visual_load_on_aurally_and_visually_guided_target.md",
+      "x": 80,
+      "y": 10060,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "5fa384c8a6a74145",
+      "type": "text",
+      "x": 80,
+      "y": 10164,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献研究了3D虚拟听觉线索对目标获取时间的影响，但未将其与VR运动参数、感觉预期、补偿信号或晕动症发生程度相关联。研究背景是提高工作站中的目标获取效率，而非缓解晕动症。"
+    },
+    {
+      "id": "1b7a8e02e1044d41",
+      "type": "file",
+      "file": "素材文档/Alexandra_Voinescu_-_Exploring_Attention_in_VR_Effects_of_Visual_and_Auditory_Modalities_[2020].md",
+      "x": 80,
+      "y": 10240,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "36d18e849dca4a1c",
+      "type": "text",
+      "x": 80,
+      "y": 10344,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献未研究空间化音频线索或任何与VR运动参数相对应的听觉线索。研究中使用的听觉刺激是鱼的名字，用于注意力任务，与提供感觉预期或补偿信号以降低晕动症无关。"
+    },
+    {
+      "id": "5c3dc22a0f744926",
+      "type": "file",
+      "file": "素材文档/Guy_Gingras_-_The_Differing_Impact_of_Multisensory_and_Unisensory_Integration_on_Behavior_[2009].md",
+      "x": 80,
+      "y": 10420,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "493c459424b14bcc",
+      "type": "text",
+      "x": 80,
+      "y": 10524,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献研究了听觉刺激在空间定位任务中与视觉刺激整合的效果，但并未探讨这些线索的“预期性”功能。全文未涉及虚拟现实环境、运动参数、空间化音频作为补偿信号或晕动症。"
+    },
+    {
+      "id": "b68d0e02777c492b",
+      "type": "file",
+      "file": "素材文档/Cross-Domain_Analysis_of_Cybersickness_and_Motion_Sickness_Mitigation_Strategies.md",
+      "x": 80,
+      "y": 10600,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "7523b2ff647b4d2b",
+      "type": "text",
+      "x": 80,
+      "y": 10704,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容中，没有任何标题或参考文献提及使用音频、听觉或声音线索作为缓解晕动症或VR不适的方法。所有列出的干预措施均为视觉、前庭、药物或其他类型，未涉及听觉线索。"
+    },
+    {
+      "id": "f74d311c303a4dc1",
+      "type": "file",
+      "file": "素材文档/The_Effects_of_Auditory_Visual_and_Cognitive_Distractions_on_Cybersickness_in_Virtual_Reality.md",
+      "x": 80,
+      "y": 10780,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "a57f171a45554ab9",
+      "type": "text",
+      "x": 80,
+      "y": 10884,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容仅包含参考文献列表，没有提供任何章节的正文文本。因此，无法从文本中提取与预期性听觉线索缓解效果相关的任何证据。"
+    },
+    {
+      "id": "366f65dc194944dc",
+      "type": "file",
+      "file": "素材文档/Katharina_Margareta_Theresa_Pöhlmann_-_You_spin_me_right_round,_baby,_right_round_Examining_the_Impact_of_Multi-Sensory_Self-Motio.md",
+      "x": 80,
+      "y": 10960,
+      "width": 320,
+      "height": 100,
+      "color": "2"
+    },
+    {
+      "id": "1924a03599a94302",
+      "type": "text",
+      "x": 80,
+      "y": 11064,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:1] contradictory — 文献的实验结果明确反驳了命题。研究发现，单独的听觉运动线索（C2-A）对缓解晕动症没有显示出有益效果，其症状评分与无缓解措施的对照组（C5-NC）相似，因此直接与命题的预期效果相矛盾。"
+    }
+  ],
+  "edges": []
+}

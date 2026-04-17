@@ -1,0 +1,1154 @@
+{
+  "nodes": [
+    {
+      "id": "fb52ffaaea3a4244",
+      "type": "group",
+      "x": 40,
+      "y": 40,
+      "width": 400,
+      "height": 3680,
+      "label": "方面 A: 视觉与听觉系统在运动感知中的功能分工不同\n\"视觉与听觉系统在空间运动信息的编码方式、时间精度及与前庭系统的整合权重上存在系统性差异\""
+    },
+    {
+      "id": "975a147740b7439a",
+      "type": "file",
+      "file": "素材文档/Witold_Pawełczyk_-_Understanding_Cybersickness_and_Presence_in_Seated_VR_A_Foundation_for_Exploring_Therapeutic_Applications_of_Im.md",
+      "x": 80,
+      "y": 80,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "e4131429d97f47bb",
+      "type": "text",
+      "x": 80,
+      "y": 184,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 所提供的文献章节内容列表仅包含参考文献条目和部分章节页码，没有提供任何具体的章节文本内容。因此，无法从文本中提取与视觉和听觉系统在运动感知中的功能分工差异相关的证据。"
+    },
+    {
+      "id": "99f521f5a62c476a",
+      "type": "file",
+      "file": "素材文档/Eunhee_Chang_-_Virtual_Reality_Sickness_A_Review_of_Causes_and_Measurements_[2020].md",
+      "x": 80,
+      "y": 260,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "3808a6ef16e54f94",
+      "type": "text",
+      "x": 80,
+      "y": 364,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确指出人类通过前庭、视觉和本体感觉等多种感官来感知定向和自我运动，这暗示了不同感官（如视觉）在运动感知中具有不同的功能角色。虽然未直接比较视觉与听觉，但强调了多感官整合，为视觉系统在运动感知中的"
+    },
+    {
+      "id": "27914db9b0f14196",
+      "type": "file",
+      "file": "素材文档/s41526-025-00478-9.md",
+      "x": 80,
+      "y": 440,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "7903d321455b4892",
+      "type": "text",
+      "x": 80,
+      "y": 544,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容专注于视觉预期线索对运动病的影响，未提及听觉系统或对视觉与听觉系统在运动感知中的编码方式、时间精度或与前庭系统整合权重进行比较。"
+    },
+    {
+      "id": "cae963f65b8d4236",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 620,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "84b74553bd0c4d2c",
+      "type": "text",
+      "x": 80,
+      "y": 724,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献中多次提及视觉在诱发晕动症和维持姿势平衡中的核心作用，并强调了视觉与前庭系统的整合。虽然未直接比较听觉，但通过强调视觉在空间定向和运动感知中的独特角色，间接支持了视觉与听觉在功能分工上存在差异的观"
+    },
+    {
+      "id": "2b2fe0ab47d640ff",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_The_(in)effectiveness_of_anticipatory_vibrotactile_cues_in_mitigating_motion_sickness_[2023].md",
+      "x": 80,
+      "y": 800,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "a3ec9cd215cc4bdc",
+      "type": "text",
+      "x": 80,
+      "y": 904,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要研究振动触觉线索对晕动病的缓解效果，并提及视觉和听觉线索作为背景信息。但全文未对视觉和听觉系统在运动感知中的具体编码方式、时间精度或与前庭系统的整合权重等系统性差异进行任何讨论或比较。"
+    },
+    {
+      "id": "e06974501c9d4736",
+      "type": "file",
+      "file": "素材文档/xin-et-al-2025-effects-of-auditory-anticipatory-cues-and-lead-time-on-visually-induced-motion-sickness.md",
+      "x": 80,
+      "y": 980,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "6a65f64b106f4fa7",
+      "type": "text",
+      "x": 80,
+      "y": 1084,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确阐述了CNS在整合视觉、前庭和本体感觉信号以形成运动预期模型中的核心作用，并指出感觉冲突常发生在视觉与前庭线索之间。这间接表明不同感觉模态（如视觉、听觉）在运动感知中扮演不同角色，且整合权重存"
+    },
+    {
+      "id": "3605f38f31184d21",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 1160,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "3871d1fef22445e7",
+      "type": "text",
+      "x": 80,
+      "y": 1264,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献通过分别研究听觉预期线索（如音频提示）和视觉预期线索（如视觉显示、周边视觉前馈系统）对缓解晕动症的效果，间接支持了两种模态在运动感知中扮演不同角色的观点。这些研究默认或暗示了视觉和听觉系统在提供运"
+    },
+    {
+      "id": "66e3e181f1ac4eab",
+      "type": "file",
+      "file": "素材文档/B._Keshavarz_-_Demonstrating_the_Potential_for_Dynamic_Auditory_Stimulation_to_Contribute_to_Motion_Sickness_[2014].md",
+      "x": 80,
+      "y": 1340,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "4275536db9dd485d",
+      "type": "text",
+      "x": 80,
+      "y": 1444,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。引言部分讨论了听觉线索可在无视觉、前庭或体感信息时诱发运动错觉（vection），这表明听觉系统在运动感知中具有独立功能。同时，文献指出听觉信息可能与其他感觉信息（如前庭）冲突，暗"
+    },
+    {
+      "id": "bfc3e9b9748f4001",
+      "type": "file",
+      "file": "素材文档/Combined_effects_of_auditory_and_visual_cues_on_the_perception_of_vection.md",
+      "x": 80,
+      "y": 1520,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "8b6fe08de72f4b6b",
+      "type": "text",
+      "x": 80,
+      "y": 1624,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献通过比较纯视觉、纯听觉和视听结合的vection强度与潜伏期，间接支持了功能分工差异。视觉刺激能独立诱发强烈且稳定的vection，并受旋转速度显著影响；而听觉诱发的vection较弱且不稳定，且"
+    },
+    {
+      "id": "71abd06557294323",
+      "type": "file",
+      "file": "素材文档/Auditorily-induced_illusory_self-motion_A_review.md",
+      "x": 80,
+      "y": 1700,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "f0bc61ff02e843c1",
+      "type": "text",
+      "x": 80,
+      "y": 1804,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确指出听觉线索在自运动感知上通常弱于视觉线索，这间接支持了两种模态在编码强度或权重上存在差异。同时，文献强调了前庭信息在特定运动状态下的缺失，以及环境线索（包括视觉和听觉）在解决感知模糊性中的作"
+    },
+    {
+      "id": "3c79e926e1ce47d8",
+      "type": "file",
+      "file": "素材文档/Assessing_the_Impact_of_Alert_Modalities_on_User_Performance_and_Comprehension_in_Controlled_Workload_Conditions.md",
+      "x": 80,
+      "y": 1880,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "5d691078b01b45ea",
+      "type": "text",
+      "x": 80,
+      "y": 1984,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要研究不同警报模态（视觉、听觉、触觉）在虚拟现实任务中对反应时间、任务表现和认知负荷的影响。全文未涉及视觉与听觉系统在空间运动信息编码、时间精度或与前庭系统整合方面的具体机制或差异。"
+    },
+    {
+      "id": "74245bf0e0c44bcd",
+      "type": "file",
+      "file": "素材文档/Effects_of_increasing_visual_load_on_aurally_and_visually_guided_target.md",
+      "x": 80,
+      "y": 2060,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "98fce54e2ee14ac2",
+      "type": "text",
+      "x": 80,
+      "y": 2164,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献通过比较视觉线索、听觉线索及组合线索在目标获取任务中的表现，间接表明两种模态在引导空间运动（目标获取）的效率上存在差异。视觉线索单独使用时比听觉线索更快，这暗示了两种系统在编码或处理空间信息的方式"
+    },
+    {
+      "id": "39d3e8deec4f4d44",
+      "type": "file",
+      "file": "素材文档/Patrick_Albus_-_The_modality_effect_reverses_in_a_virtual_reality_learning_environment_and_influences_cognitive_load_[2023].md",
+      "x": 80,
+      "y": 2240,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "5ffa7f301a8e4a22",
+      "type": "text",
+      "x": 80,
+      "y": 2344,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献全文聚焦于虚拟现实学习环境中文本呈现方式（视觉 vs. 视听）对学习效果和认知负荷的影响，并未探讨视觉与听觉系统在运动感知、空间信息编码、时间精度或与前庭系统整合方面的具体差异。"
+    },
+    {
+      "id": "a026168dd8bd4f9d",
+      "type": "file",
+      "file": "素材文档/Psychophysiology_-_2010_-_Klingner_-_Effects_of_visual_and_verbal_presentation_on_cognitive_load_in_vigilance__memory__and.md",
+      "x": 80,
+      "y": 2420,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "b32b9e9e9fd54069",
+      "type": "text",
+      "x": 80,
+      "y": 2524,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献主要研究不同模态（听觉与视觉）呈现任务时对认知负荷（以瞳孔扩张为指标）和任务表现的影响，涉及工作记忆、警觉性等认知过程。文献未探讨视觉与听觉系统在空间运动信息编码、时间精度或与前庭系统整合方面的"
+    },
+    {
+      "id": "0267587b92244555",
+      "type": "file",
+      "file": "素材文档/Alexandra_Voinescu_-_Exploring_Attention_in_VR_Effects_of_Visual_and_Auditory_Modalities_[2020].md",
+      "x": 80,
+      "y": 2600,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "985ad6b764314b01",
+      "type": "text",
+      "x": 80,
+      "y": 2704,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要研究VR环境中视觉与听觉模态对持续性注意的影响，关注反应时、错误率等行为指标。未涉及空间运动信息编码、时间精度或与前庭系统整合等神经机制或功能分工的系统性差异。"
+    },
+    {
+      "id": "f3132a1fa9c64ab8",
+      "type": "file",
+      "file": "素材文档/Auditory_Versus_Visual_Stimulus_Effects_on_Cognitive_Performance_During_the_N-back_Task.md",
+      "x": 80,
+      "y": 2780,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "d7bcc34f8caa40cc",
+      "type": "text",
+      "x": 80,
+      "y": 2884,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献明确指出视觉和听觉刺激在输入阶段处理方式不同，并提供了具体的行为证据（视觉反应更快，听觉更准确），这间接支持了两种模态在信息编码和时间精度上存在差异的命题。但文献未直接涉及空间运动信息编码或与前庭"
+    },
+    {
+      "id": "2ad866bb81884fcb",
+      "type": "file",
+      "file": "素材文档/Fast_or_Safe_How_Performance_Objectives_DetermineModality_Output_Choices_While_Interacting_on_the_Move.md",
+      "x": 80,
+      "y": 2960,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "31e339d4c2704acb",
+      "type": "text",
+      "x": 80,
+      "y": 3064,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。它表明音频输出不占用视觉注意力，从而减少了任务间的感知干扰，而视觉输出会显著损害驾驶（运动控制）表现。这暗示了视觉和听觉在支持运动控制任务（如车道保持）时存在功能差异，视觉对空间运"
+    },
+    {
+      "id": "7f1a51837a734eae",
+      "type": "file",
+      "file": "素材文档/Guy_Gingras_-_The_Differing_Impact_of_Multisensory_and_Unisensory_Integration_on_Behavior_[2009].md",
+      "x": 80,
+      "y": 3140,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "e591e24e95224268",
+      "type": "text",
+      "x": 80,
+      "y": 3244,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献通过比较跨模态（视觉-听觉）与模态内（视觉-视觉）整合的行为结果，间接支持了视觉与听觉系统在功能上存在差异。实验表明，跨模态整合在提升定位准确性和减少错误方面显著优于模态内整合，这暗示了两种模态在"
+    },
+    {
+      "id": "5e726e853761481e",
+      "type": "file",
+      "file": "素材文档/Ryan_Canales_-_Performance_Is_Not_Everything_Audio_Feedback_Preferred_Over_Visual_Feedback_for_Grasping_Task_in_Virtual_Reality_[2.md",
+      "x": 80,
+      "y": 3320,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "aadc2b0270f145cc",
+      "type": "text",
+      "x": 80,
+      "y": 3424,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要研究虚拟现实中视听反馈对抓取任务表现、所有权感和偏好的影响，并未探讨视觉与听觉系统在运动感知中的底层神经编码机制、时间精度或与前庭系统的整合差异。"
+    },
+    {
+      "id": "cb98d91740264abe",
+      "type": "file",
+      "file": "素材文档/Katharina_Margareta_Theresa_Pöhlmann_-_You_spin_me_right_round,_baby,_right_round_Examining_the_Impact_of_Multi-Sensory_Self-Motio.md",
+      "x": 80,
+      "y": 3500,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "d7c1ae83464d4e60",
+      "type": "text",
+      "x": 80,
+      "y": 3604,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。引言部分指出晕动症源于感觉系统（如前庭与视觉）之间的信息不匹配，暗示了不同模态在运动信息编码和整合上的差异。讨论部分明确指出听觉线索引发的运动感知（vection）比视觉线索更弱，"
+    },
+    {
+      "id": "90573d0b3c534246",
+      "type": "group",
+      "x": 40,
+      "y": 3770,
+      "width": 400,
+      "height": 3680,
+      "label": "方面 B: 两种模态对任务表现的干扰程度预计不同\n\"视觉预期线索与听觉预期线索对同一 VR 任务中的认知资源占用程度不同，因而对任务表现的潜在干扰不等\""
+    },
+    {
+      "id": "c8163f797234436a",
+      "type": "file",
+      "file": "素材文档/Witold_Pawełczyk_-_Understanding_Cybersickness_and_Presence_in_Seated_VR_A_Foundation_for_Exploring_Therapeutic_Applications_of_Im.md",
+      "x": 80,
+      "y": 3810,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "b4e8606de3764e58",
+      "type": "text",
+      "x": 80,
+      "y": 3914,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 所提供的文献章节内容列表仅包含参考文献条目和部分章节页码，没有提供任何具体的章节文本内容。因此，无法从文本中提取与不同模态预期线索对VR任务表现干扰程度差异相关的证据。"
+    },
+    {
+      "id": "0bca9d6c08f04aaf",
+      "type": "file",
+      "file": "素材文档/Eunhee_Chang_-_Virtual_Reality_Sickness_A_Review_of_Causes_and_Measurements_[2020].md",
+      "x": 80,
+      "y": 3990,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "9d818556d15a42b8",
+      "type": "text",
+      "x": 80,
+      "y": 4094,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要关注VR晕动症的成因、测量和缓解方法，涉及硬件、内容和人为因素。虽然提到了多模态保真度假设，但未具体讨论视觉或听觉预期线索对认知资源占用或任务表现干扰的差异。因此，该命题在文中未被涉及。"
+    },
+    {
+      "id": "1f22489d51a246e8",
+      "type": "file",
+      "file": "素材文档/s41526-025-00478-9.md",
+      "x": 80,
+      "y": 4170,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "a9e50022ad0d400f",
+      "type": "text",
+      "x": 80,
+      "y": 4274,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献仅研究了视觉预期线索作为对抗措施的效果，未涉及听觉预期线索，也未比较两种模态对认知资源占用或任务表现干扰的差异。"
+    },
+    {
+      "id": "fda478a8e7b9414c",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 4350,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "ef31d52e779f410e",
+      "type": "text",
+      "x": 80,
+      "y": 4454,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节列表主要关注晕动症、姿势稳定性、运动感知的理论与实验，以及自动驾驶中的晕车问题。其中没有直接研究或讨论视觉与听觉预期线索在VR任务中对认知资源占用或任务表现干扰的比较。"
+    },
+    {
+      "id": "6b24fe50bde447ed",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_The_(in)effectiveness_of_anticipatory_vibrotactile_cues_in_mitigating_motion_sickness_[2023].md",
+      "x": 80,
+      "y": 4530,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "f46f91abadbc46da",
+      "type": "text",
+      "x": 80,
+      "y": 4634,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。引言部分指出，乘客可能从事占用视觉或听觉系统的非驾驶相关任务，这暗示了视觉和听觉通道在任务中可能被占用。摘要中明确说明选择振动触觉线索的原因是其不会干扰乘客可能进行的（视听）任务，"
+    },
+    {
+      "id": "48c35a0a95384d15",
+      "type": "file",
+      "file": "素材文档/xin-et-al-2025-effects-of-auditory-anticipatory-cues-and-lead-time-on-visually-induced-motion-sickness.md",
+      "x": 80,
+      "y": 4710,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "9c1d76d2e2d443bf",
+      "type": "text",
+      "x": 80,
+      "y": 4814,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献直接指出，依赖视觉线索来减轻晕动症会增加视觉系统的认知负荷并可能降低沉浸感，从而暗示视觉线索对认知资源的占用和潜在干扰。同时，文献通过比较非语音和语音听觉线索，指出非语音线索在复杂声音环境中抗干扰"
+    },
+    {
+      "id": "5f5c369e69de40fe",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 4890,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "d4678b9e955b44dc",
+      "type": "text",
+      "x": 80,
+      "y": 4994,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 所提供的文献章节内容（主要是参考文献列表和标题）聚焦于利用预期线索（视觉或听觉）来缓解晕动症，并未涉及这些线索在VR任务中对认知资源占用程度的直接比较，也未探讨它们对非晕动症相关任务表现（如认知任务、"
+    },
+    {
+      "id": "c9d5b81bb665496a",
+      "type": "file",
+      "file": "素材文档/B._Keshavarz_-_Demonstrating_the_Potential_for_Dynamic_Auditory_Stimulation_to_Contribute_to_Motion_Sickness_[2014].md",
+      "x": 80,
+      "y": 5070,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "834ec8a065d44be6",
+      "type": "text",
+      "x": 80,
+      "y": 5174,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献提供了实证研究的直接支持。结果表明，在诱发运动病（MS）方面，纯视觉刺激比纯听觉刺激更强（更多参与者报告症状，且更严重），而添加听觉线索到视觉刺激中并未显著改变MS，但增强了vection。这直接"
+    },
+    {
+      "id": "0970c1650ca44e0e",
+      "type": "file",
+      "file": "素材文档/Combined_effects_of_auditory_and_visual_cues_on_the_perception_of_vection.md",
+      "x": 80,
+      "y": 5250,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "e956fc2b0c774ffb",
+      "type": "text",
+      "x": 80,
+      "y": 5354,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:3] neutral — 文献测量了运动病（MS）和姿势稳定性（COP）作为任务表现的潜在干扰指标。结果表明，添加听觉线索并未显著影响这些指标，这与“干扰程度不同”的命题不直接矛盾，但也没有提供关于认知资源占用差异的证据。文献"
+    },
+    {
+      "id": "c7d9ade88af34701",
+      "type": "file",
+      "file": "素材文档/Auditorily-induced_illusory_self-motion_A_review.md",
+      "x": 80,
+      "y": 5430,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "ab8b1728e2a34db8",
+      "type": "text",
+      "x": 80,
+      "y": 5534,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 引言部分主要回顾了视听线索在诱发自运动错觉（vection）方面的研究历史和现状，并讨论了多感官整合的背景。但并未具体涉及或比较视觉与听觉预期线索在特定VR任务中对认知资源占用或任务表现干扰的差异。"
+    },
+    {
+      "id": "f65dfd0eac3c4a1c",
+      "type": "file",
+      "file": "素材文档/Assessing_the_Impact_of_Alert_Modalities_on_User_Performance_and_Comprehension_in_Controlled_Workload_Conditions.md",
+      "x": 80,
+      "y": 5610,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "d51f9199ebba4234",
+      "type": "text",
+      "x": 80,
+      "y": 5714,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献未直接测量认知资源占用，但通过反应时间差异间接表明听觉警报需要更高的认知处理（即可能占用更多认知资源）。然而，任务表现本身未受警报类型影响，因此对表现的“潜在干扰”在行为结果上未体现，但认知处理负"
+    },
+    {
+      "id": "4617bb34b3014912",
+      "type": "file",
+      "file": "素材文档/Effects_of_increasing_visual_load_on_aurally_and_visually_guided_target.md",
+      "x": 80,
+      "y": 5790,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "fb145a45a8de4e56",
+      "type": "text",
+      "x": 80,
+      "y": 5894,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献通过实证研究直接证明，在高视觉负荷下，听觉线索比视觉线索或组合线索导致更慢、错误更多的表现，且次级视觉任务在听觉线索存在时更难执行。这直接支持了不同模态线索对任务表现（特别是当存在认知资源竞争时）"
+    },
+    {
+      "id": "0e4a19054d694c52",
+      "type": "file",
+      "file": "素材文档/Patrick_Albus_-_The_modality_effect_reverses_in_a_virtual_reality_learning_environment_and_influences_cognitive_load_[2023].md",
+      "x": 80,
+      "y": 5970,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "7d2a15a248444cf8",
+      "type": "text",
+      "x": 80,
+      "y": 6074,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。引言部分基于理论假设，认为VR中过多的视觉输入可能导致超载，因此建议通过听觉通道呈现额外信息以减轻视觉负荷，这隐含了两种模态对认知资源占用不同的预期。然而，结果部分（如摘要）显示，"
+    },
+    {
+      "id": "5b5e75b4140f4053",
+      "type": "file",
+      "file": "素材文档/Psychophysiology_-_2010_-_Klingner_-_Effects_of_visual_and_verbal_presentation_on_cognitive_load_in_vigilance__memory__and.md",
+      "x": 80,
+      "y": 6150,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "15e2126424824956",
+      "type": "text",
+      "x": 80,
+      "y": 6254,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献通过三项实验（心算、数字序列记忆、警觉性任务）直接比较了听觉与视觉呈现方式。结果一致表明，听觉呈现导致更大的瞳孔扩张（认知负荷指标）和更差的任务表现（更高的错误率）。这直接支持了听觉线索比视觉线索"
+    },
+    {
+      "id": "faa847e8f9db424d",
+      "type": "file",
+      "file": "素材文档/Alexandra_Voinescu_-_Exploring_Attention_in_VR_Effects_of_Visual_and_Auditory_Modalities_[2020].md",
+      "x": 80,
+      "y": 6330,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "d5a98f95bc86467b",
+      "type": "text",
+      "x": 80,
+      "y": 6434,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 研究结果直接显示了两种模态对同一VR持续性注意任务表现（反应时、错误率）的不同影响模式。听觉条件下反应时更慢、遗漏错误更多，而视觉条件下则出现更多执行错误，这直接证明了两种模态对任务表现的干扰模式存在"
+    },
+    {
+      "id": "4fb3d602d4394b23",
+      "type": "file",
+      "file": "素材文档/Auditory_Versus_Visual_Stimulus_Effects_on_Cognitive_Performance_During_the_N-back_Task.md",
+      "x": 80,
+      "y": 6510,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "87bb66ecc13e416a",
+      "type": "text",
+      "x": 80,
+      "y": 6614,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献提供了直接的实证结果：听觉条件更准确，视觉条件反应更快。作者的理论解释（如视觉双重编码可能干扰注意和序列项目保持）直接支持了不同模态对任务表现（准确性和速度）的干扰程度不同的命题。这属于实证研究支"
+    },
+    {
+      "id": "331b94bae41246c9",
+      "type": "file",
+      "file": "素材文档/Fast_or_Safe_How_Performance_Objectives_DetermineModality_Output_Choices_While_Interacting_on_the_Move.md",
+      "x": 80,
+      "y": 6690,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "71dca815c8264a3d",
+      "type": "text",
+      "x": 80,
+      "y": 6794,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献通过实证研究直接支持该命题。它明确比较了视觉和音频界面在双任务（驾驶和次级查找任务）情境下的表现。结果表明，音频界面对主要驾驶任务（车道保持）的干扰显著小于视觉界面，视觉界面导致车辆横向偏差显著增"
+    },
+    {
+      "id": "5900741b6ce140fc",
+      "type": "file",
+      "file": "素材文档/Guy_Gingras_-_The_Differing_Impact_of_Multisensory_and_Unisensory_Integration_on_Behavior_[2009].md",
+      "x": 80,
+      "y": 6870,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "3453af3a219948f8",
+      "type": "text",
+      "x": 80,
+      "y": 6974,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献主要研究多感官与单感官整合在定位任务中的行为增强效应，并未涉及预期线索、认知资源占用或VR任务中的潜在干扰问题。其焦点是刺激呈现后的整合结果，而非线索对任务表现的干扰机制。"
+    },
+    {
+      "id": "9e482bef70844115",
+      "type": "file",
+      "file": "素材文档/Ryan_Canales_-_Performance_Is_Not_Everything_Audio_Feedback_Preferred_Over_Visual_Feedback_for_Grasping_Task_in_Virtual_Reality_[2.md",
+      "x": 80,
+      "y": 7050,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "08f1bd2e1b7a461d",
+      "type": "text",
+      "x": 80,
+      "y": 7154,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献提供了直接实证证据：与无反馈或视觉反馈相比，单独的听觉反馈显著延长了初始抓取时间，表明听觉线索可能对抓取动作的启动产生了干扰或不同的认知处理需求，从而影响了任务表现。"
+    },
+    {
+      "id": "5a4178efda2841eb",
+      "type": "file",
+      "file": "素材文档/Katharina_Margareta_Theresa_Pöhlmann_-_You_spin_me_right_round,_baby,_right_round_Examining_the_Impact_of_Multi-Sensory_Self-Motio.md",
+      "x": 80,
+      "y": 7230,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "0ff932e3d8ae4953",
+      "type": "text",
+      "x": 80,
+      "y": 7334,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:3] neutral — 文献内容与该命题关系为中性。讨论部分提到更强的晕动症会导致任务表现下降，但明确指出多感官线索组合（包括视觉和听觉）并未影响任务表现。这并未直接比较视觉与听觉线索各自对认知资源占用或任务干扰的差异，而是"
+    },
+    {
+      "id": "8fccc36a60e9417c",
+      "type": "group",
+      "x": 40,
+      "y": 7500,
+      "width": 400,
+      "height": 3680,
+      "label": "方面 C: 多感官整合理论对模态特异性效应的预测\n\"多感官整合理论预测，不同模态的预期线索通过不同的整合通路发挥作用，其效能受任务类型和个体差异的调节方式不同\""
+    },
+    {
+      "id": "0e008d6726a2434c",
+      "type": "file",
+      "file": "素材文档/Witold_Pawełczyk_-_Understanding_Cybersickness_and_Presence_in_Seated_VR_A_Foundation_for_Exploring_Therapeutic_Applications_of_Im.md",
+      "x": 80,
+      "y": 7540,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "c7a06b705d9e4353",
+      "type": "text",
+      "x": 80,
+      "y": 7644,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 所提供的文献章节内容列表仅包含参考文献条目和部分章节页码，没有提供任何具体的章节文本内容。因此，无法从文本中提取与多感官整合理论对模态特异性效应预测相关的证据。"
+    },
+    {
+      "id": "74a64746743342b0",
+      "type": "file",
+      "file": "素材文档/Eunhee_Chang_-_Virtual_Reality_Sickness_A_Review_of_Causes_and_Measurements_[2020].md",
+      "x": 80,
+      "y": 7720,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "0ff8b2ac247e41de",
+      "type": "text",
+      "x": 80,
+      "y": 7824,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在摘要中提出了多模态保真度假设，作为未来研究的方向，这暗示了考虑不同感官模态在减少VR晕动症中的重要性。虽然未详细阐述不同模态的整合通路或调节方式，但该假设间接支持了多感官整合理论中模态特异性效应"
+    },
+    {
+      "id": "557b6eb40bfd4c67",
+      "type": "file",
+      "file": "素材文档/s41526-025-00478-9.md",
+      "x": 80,
+      "y": 7900,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "ab1df866d0a04d50",
+      "type": "text",
+      "x": 80,
+      "y": 8004,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在讨论中提及感觉冲突理论，并暗示准确的视觉信息有助于大脑形成更精确的预期，这间接支持了不同模态（此处为视觉）的线索通过影响预期形成而发挥特定作用。但文献未明确讨论不同模态的整合通路差异，也未涉及任"
+    },
+    {
+      "id": "a0e23abe371c4e2a",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 8080,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "c87b067eb5934c54",
+      "type": "text",
+      "x": 80,
+      "y": 8184,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献中提出的晕动症理论（如感觉冲突理论）本质上是多感官整合理论的一种应用，强调了视觉、前庭等不同感觉输入冲突导致症状。同时，文献指出个体在晕动症易感性上存在差异。这间接支持了不同感觉模态的整合效应受个"
+    },
+    {
+      "id": "76ff16e7caec48d8",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_The_(in)effectiveness_of_anticipatory_vibrotactile_cues_in_mitigating_motion_sickness_[2023].md",
+      "x": 80,
+      "y": 8260,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "58a9c2dde7f4470c",
+      "type": "text",
+      "x": 80,
+      "y": 8364,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。引言部分基于神经失配理论，指出改善预期可以缓解晕动病，并列举了通过视觉或听觉线索提供预期的研究。同时，文献特别指出视觉线索有时会加剧神经失配，反而引发晕动病。这暗示了不同模态线索（"
+    },
+    {
+      "id": "59086d9f460849ac",
+      "type": "file",
+      "file": "素材文档/xin-et-al-2025-effects-of-auditory-anticipatory-cues-and-lead-time-on-visually-induced-motion-sickness.md",
+      "x": 80,
+      "y": 8440,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "d3aef08338b14c51",
+      "type": "text",
+      "x": 80,
+      "y": 8544,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献基于感觉冲突理论，发现听觉预期线索通过提供运动信息帮助大脑准备视觉-前庭冲突，从而减轻VIMS，这体现了多感官整合的机制。研究结果明确显示非语音线索比语音线索更有效，暗示了不同线索类型（可视为模态"
+    },
+    {
+      "id": "b1bc4566a44147bf",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 8620,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "c49b14baf40e4f72",
+      "type": "text",
+      "x": 80,
+      "y": 8724,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献引用了基于感觉冲突或神经失配的晕动症理论模型（如Reason, 1978; Oman, 1982），这些是多感官整合理论在晕动症背景下的具体应用。文献也讨论了设计预测性运动线索（包括不同模态）来缓"
+    },
+    {
+      "id": "1770c692bd3a4baa",
+      "type": "file",
+      "file": "素材文档/B._Keshavarz_-_Demonstrating_the_Potential_for_Dynamic_Auditory_Stimulation_to_Contribute_to_Motion_Sickness_[2014].md",
+      "x": 80,
+      "y": 8800,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "98d7185ef77c4c0d",
+      "type": "text",
+      "x": 80,
+      "y": 8904,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。背景部分提及多感官整合的基本机制及不同模态信息不一致时可能导致错觉，暗示了不同整合通路的存在。讨论部分指出纯听觉刺激诱发MS的效果较弱，且仅在特定情况和个体中出现，这间接支持了效能"
+    },
+    {
+      "id": "dc0a93d81f354ead",
+      "type": "file",
+      "file": "素材文档/Combined_effects_of_auditory_and_visual_cues_on_the_perception_of_vection.md",
+      "x": 80,
+      "y": 8980,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "f0e423659c424eda",
+      "type": "text",
+      "x": 80,
+      "y": 9084,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献支持多感官整合能增强vection感知，这间接符合整合理论的一般预测。同时，它指出纯听觉线索的效能（仅半数被试报告，且感觉较弱）存在明显的个体差异和模态特异性（弱于视觉）。这些发现暗示了不同模态线"
+    },
+    {
+      "id": "084a6954f98b4943",
+      "type": "file",
+      "file": "素材文档/Auditorily-induced_illusory_self-motion_A_review.md",
+      "x": 80,
+      "y": 9160,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "84d6dd62f4be4bc7",
+      "type": "text",
+      "x": 80,
+      "y": 9264,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献指出听觉诱发的运动错觉容易被提供稳定环境信息的其他感觉模态（如视觉）所破坏，这间接支持了不同模态线索通过竞争或整合来影响感知效能的观点，符合多感官整合理论中关于模态间相互作用和情境依赖性的预测。同"
+    },
+    {
+      "id": "4ef91847cbda4c95",
+      "type": "file",
+      "file": "素材文档/Assessing_the_Impact_of_Alert_Modalities_on_User_Performance_and_Comprehension_in_Controlled_Workload_Conditions.md",
+      "x": 80,
+      "y": 9340,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "92d3f51237734183",
+      "type": "text",
+      "x": 80,
+      "y": 9444,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献在“相关工作”部分提到了多感官界面，但未引用或讨论多感官整合理论（如神经通路、整合模型）。研究结果显示了警报类型的反应时间差异，但未从理论层面解释其机制，也未探讨任务类型或个体差异对模态效能的调节"
+    },
+    {
+      "id": "baad221c7dd34e80",
+      "type": "file",
+      "file": "素材文档/Effects_of_increasing_visual_load_on_aurally_and_visually_guided_target.md",
+      "x": 80,
+      "y": 9520,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "8377fb7e0ca54a58",
+      "type": "text",
+      "x": 80,
+      "y": 9624,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献观察到组合线索（视听）产生最快表现，这符合多感官整合的增效效应。同时，研究通过比较不同视觉负荷任务下线索效能的差异，检验了线索的“权重”是否随任务类型变化，这间接呼应了多感官整合理论中效能受任务调"
+    },
+    {
+      "id": "f7eb2c2f66ed44cb",
+      "type": "file",
+      "file": "素材文档/Patrick_Albus_-_The_modality_effect_reverses_in_a_virtual_reality_learning_environment_and_influences_cognitive_load_[2023].md",
+      "x": 80,
+      "y": 9700,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "345944bd97e94545",
+      "type": "text",
+      "x": 80,
+      "y": 9804,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。摘要和讨论部分明确指出，基于传统多媒体理论（如通道理论）的预测（视听呈现优于纯视觉）在VR学习环境中被逆转。结论部分进一步指出，这种逆转可能意味着VR环境需要不同于传统环境的认知过"
+    },
+    {
+      "id": "b734d4bc9a83458d",
+      "type": "file",
+      "file": "素材文档/Psychophysiology_-_2010_-_Klingner_-_Effects_of_visual_and_verbal_presentation_on_cognitive_load_in_vigilance__memory__and.md",
+      "x": 80,
+      "y": 9880,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "09888d91eb3a44c1",
+      "type": "text",
+      "x": 80,
+      "y": 9984,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献未直接引用或检验多感官整合理论。然而，其发现（视觉与听觉呈现导致不同的认知负荷和表现模式）以及用工作记忆双编码理论（dual codes）和刺激后视觉持续性（poststimulus visual"
+    },
+    {
+      "id": "ea6246f192294f91",
+      "type": "file",
+      "file": "素材文档/Alexandra_Voinescu_-_Exploring_Attention_in_VR_Effects_of_Visual_and_Auditory_Modalities_[2020].md",
+      "x": 80,
+      "y": 10060,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "4b7b1c066e6b432c",
+      "type": "text",
+      "x": 80,
+      "y": 10164,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献引言部分指出在更生态的VR环境中研究模态效应的重要性，这间接呼应了多感官整合理论对情境（任务类型）调节作用的关注。结果部分显示，心理负荷和情境意识等个体/任务相关因素与视觉注意表现存在特定关联模式"
+    },
+    {
+      "id": "6956d236a54a42af",
+      "type": "file",
+      "file": "素材文档/Auditory_Versus_Visual_Stimulus_Effects_on_Cognitive_Performance_During_the_N-back_Task.md",
+      "x": 80,
+      "y": 10240,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "92f56a0baa734975",
+      "type": "text",
+      "x": 80,
+      "y": 10344,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献引用了双重编码等理论来解释模态差异，并提供了证据表明模态优势（如听觉准确性优势）受任务难度（任务类型的一种）调节。这间接支持了不同模态线索的效能受任务类型调节的命题。但文献未明确讨论多感官整合理论"
+    },
+    {
+      "id": "578da4e48f134525",
+      "type": "file",
+      "file": "素材文档/Fast_or_Safe_How_Performance_Objectives_DetermineModality_Output_Choices_While_Interacting_on_the_Move.md",
+      "x": 80,
+      "y": 10420,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "aef3274d661b473f",
+      "type": "text",
+      "x": 80,
+      "y": 10524,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 文献未涉及多感官整合理论。研究焦点是双任务环境下用户基于性能目标（任务优先级）对输出模态（视觉 vs. 音频）的策略性选择，以及不同模态对任务完成时间和主要任务干扰的实证比较。文中没有讨论多感官整合的"
+    },
+    {
+      "id": "ec70a51ca87a4e47",
+      "type": "file",
+      "file": "素材文档/Guy_Gingras_-_The_Differing_Impact_of_Multisensory_and_Unisensory_Integration_on_Behavior_[2009].md",
+      "x": 80,
+      "y": 10600,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "094b3eb933fe46f6",
+      "type": "text",
+      "x": 80,
+      "y": 10704,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献在引言中从理论层面阐述了多感官整合与单感官整合在计算机制上存在差异的基本原理（如独立噪声源），并在讨论中通过行为数据证实了跨模态整合的效能显著高于模态内整合。这间接支持了不同模态通过不同整合通路发"
+    },
+    {
+      "id": "246b2e9b8c1f439f",
+      "type": "file",
+      "file": "素材文档/Ryan_Canales_-_Performance_Is_Not_Everything_Audio_Feedback_Preferred_Over_Visual_Feedback_for_Grasping_Task_in_Virtual_Reality_[2.md",
+      "x": 80,
+      "y": 10780,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "837ae5e4c55f43e1",
+      "type": "text",
+      "x": 80,
+      "y": 10884,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。它引用了多感官整合能提升表现和降低感知负荷的理论背景，并指出其研究旨在填补特定任务（基于手部追踪的虚拟抓取）中多模态反馈效应的空白。这暗示了不同模态线索的效能可能因任务类型（如抓取"
+    },
+    {
+      "id": "e8d34e42739640ba",
+      "type": "file",
+      "file": "素材文档/Katharina_Margareta_Theresa_Pöhlmann_-_You_spin_me_right_round,_baby,_right_round_Examining_the_Impact_of_Multi-Sensory_Self-Motio.md",
+      "x": 80,
+      "y": 10960,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "d0086e99a8b34273",
+      "type": "text",
+      "x": 80,
+      "y": 11064,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献间接支持该命题。讨论部分明确显示了视觉与听觉运动线索在缓解晕动症效能上的显著差异，并推测听觉线索可能在不同运动条件下（如更慢、更温和的运动）更有效，这暗示了线索效能受任务/刺激类型调节。结果部分提"
+    }
+  ],
+  "edges": []
+}

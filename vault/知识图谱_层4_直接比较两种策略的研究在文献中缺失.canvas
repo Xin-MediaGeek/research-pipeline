@@ -1,0 +1,280 @@
+{
+  "nodes": [
+    {
+      "id": "eefcaf64355e4a85",
+      "type": "group",
+      "x": 40,
+      "y": 40,
+      "width": 400,
+      "height": 1340,
+      "label": "方面 A: 两类策略均在独立研究中被分别验证，但从未被置于同一实验框架内\n\"现有文献中不存在在受控条件下对预期性视觉与听觉缓解策略进行直接组间比较的实验研究\""
+    },
+    {
+      "id": "5f9dc20e6da04277",
+      "type": "file",
+      "file": "素材文档/Fei_Wu_-_Asymmetric_Lateral_Field-of-View_Restriction_to_Mitigate_Cybersickness_During_Virtual_Turns_[2022].md",
+      "x": 80,
+      "y": 80,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "533a0b986f2f46fd",
+      "type": "text",
+      "x": 80,
+      "y": 184,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 该文献明确指出，在本文研究之前，没有研究评估过虚拟转向期间非对称侧边限制器的有效性。这间接支持了“两类策略（此处指对称与非对称FOV限制）未被置于同一实验框架内比较”的命题，因为文献承认了此前比较研究"
+    },
+    {
+      "id": "17d742c4104c4a48",
+      "type": "file",
+      "file": "素材文档/u-DFOV_User-Activated_Dynamic_Field_of_View_Restriction_for_Managing_Cybersickness_and_Task_Performance.md",
+      "x": 80,
+      "y": 260,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "1f5df8885ff34d84",
+      "type": "text",
+      "x": 80,
+      "y": 364,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 本文献仅研究动态视野限制（DFOV）这一种视觉缓解策略，并比较其自动（a-DFOV）、用户手动（u-DFOV）和无干预（None）三种条件。全文未提及任何听觉缓解策略，也未涉及将视觉策略与听觉策略进行"
+    },
+    {
+      "id": "06a5b649955d4ee0",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 440,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "25e1144fe6fd4ea3",
+      "type": "text",
+      "x": 80,
+      "y": 544,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的参考文献列表仅包含文献引用信息，未提供任何章节的原文句子。因此，无法从给定文本中提取到任何与视觉和听觉缓解策略比较研究相关的具体证据。"
+    },
+    {
+      "id": "ce36a371347a4918",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 620,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "10aea2d38e424b8a",
+      "type": "text",
+      "x": 80,
+      "y": 724,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献列表引用了多篇分别研究预期性听觉线索（如Kuiper等人，2020）和预期性视觉线索（如Feenstra等人，2011；Karjanto等人，2018）的独立研究。然而，在提供的章节内容中，没有引"
+    },
+    {
+      "id": "cddd5503924f4d7c",
+      "type": "file",
+      "file": "素材文档/Assessing_the_Impact_of_Alert_Modalities_on_User_Performance_and_Comprehension_in_Controlled_Workload_Conditions.md",
+      "x": 80,
+      "y": 800,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "771b243be6da466c",
+      "type": "text",
+      "x": 80,
+      "y": 904,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献研究的是警报模态（视觉、听觉、触觉）对任务表现和反应时间的影响，其核心是比较不同感官通道的警报在认知负荷下的效果。文献中未提及或研究任何关于“预期性视觉与听觉缓解策略”或“晕动症缓解策略”的内容"
+    },
+    {
+      "id": "d200509e3ad4418c",
+      "type": "file",
+      "file": "素材文档/Psychophysiology_-_2010_-_Klingner_-_Effects_of_visual_and_verbal_presentation_on_cognitive_load_in_vigilance__memory__and.md",
+      "x": 80,
+      "y": 980,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "8edfff258ee94416",
+      "type": "text",
+      "x": 80,
+      "y": 1084,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:6] direct_support — 文献明确指出，过去几乎所有关于认知负荷（通过瞳孔扩张测量）的研究都使用听觉刺激，而后来关于视觉任务的研究是独立进行的。本研究首次在同一实验框架内（三个认知任务）直接比较了听觉和视觉呈现模式，这暗示了在"
+    },
+    {
+      "id": "a868f71522ec465c",
+      "type": "file",
+      "file": "素材文档/Fast_or_Safe_How_Performance_Objectives_DetermineModality_Output_Choices_While_Interacting_on_the_Move.md",
+      "x": 80,
+      "y": 1160,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "0518fc0c4524476a",
+      "type": "text",
+      "x": 80,
+      "y": 1264,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献指出，先前的研究主要集中于评估单一输出模态对驾驶表现的干扰程度，暗示了缺乏对两种策略的直接比较。同时，本文强调其研究重点（策略选择）与以往研究（任务交织行为）不同，这间接支持了现有文献中缺乏在同一"
+    },
+    {
+      "id": "d015c31e8cc94b03",
+      "type": "group",
+      "x": 40,
+      "y": 1430,
+      "width": 400,
+      "height": 1340,
+      "label": "方面 B: 缺乏比较数据导致策略选择缺乏实证依据\n\"在无法直接比较两种策略的晕动症缓解效果与任务表现代价的情况下，针对特定 VR 应用场景的策略选择无法基于实证依据做出\""
+    },
+    {
+      "id": "f9e93178baa94374",
+      "type": "file",
+      "file": "素材文档/Fei_Wu_-_Asymmetric_Lateral_Field-of-View_Restriction_to_Mitigate_Cybersickness_During_Virtual_Turns_[2022].md",
+      "x": 80,
+      "y": 1470,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "90613f7c0f154b89",
+      "type": "text",
+      "x": 80,
+      "y": 1574,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献专注于提出并评估一种新的非对称FOV限制技术，并将其与对称限制器及无限制条件进行比较。文献并未讨论或提及由于缺乏比较数据而导致策略选择缺乏实证依据这一更广泛的元问题。其结论是基于自身实验结果推荐"
+    },
+    {
+      "id": "1993aee71b5547a2",
+      "type": "file",
+      "file": "素材文档/u-DFOV_User-Activated_Dynamic_Field_of_View_Restriction_for_Managing_Cybersickness_and_Task_Performance.md",
+      "x": 80,
+      "y": 1650,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "4e83428d91bc4bac",
+      "type": "text",
+      "x": 80,
+      "y": 1754,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 本文献的研究焦点是评估用户手动控制DFOV（u-DFOV）相对于自动DFOV（a-DFOV）和无干预（None）的效果。其结论为u-DFOV在减少晕动症的同时能带来更好的任务表现和可用性。然而，待证命"
+    },
+    {
+      "id": "6cf3e0e2544e450a",
+      "type": "file",
+      "file": "素材文档/1-s2.0-S0003687020300211-main.md",
+      "x": 80,
+      "y": 1830,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "08ea8c39d5ad4c20",
+      "type": "text",
+      "x": 80,
+      "y": 1934,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的参考文献列表仅包含文献引用信息，未提供任何章节的原文句子。因此，无法从给定文本中提取到任何关于策略选择缺乏实证依据的直接或间接论述。"
+    },
+    {
+      "id": "67bceed8c2904ce7",
+      "type": "file",
+      "file": "素材文档/A._Reuten_-_Mitigating_Motion_Sickness_by_Anticipatory_Cues_[2024].md",
+      "x": 80,
+      "y": 2010,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "e75de93b6d754a60",
+      "type": "text",
+      "x": 80,
+      "y": 2114,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 提供的文献章节内容（主要是参考文献列表）没有包含任何直接讨论策略选择依据、比较数据缺失后果或VR应用场景中实证决策的句子。文本仅列出了相关研究，但没有对命题进行论证或提及。"
+    },
+    {
+      "id": "509ec4b60a084622",
+      "type": "file",
+      "file": "素材文档/Assessing_the_Impact_of_Alert_Modalities_on_User_Performance_and_Comprehension_in_Controlled_Workload_Conditions.md",
+      "x": 80,
+      "y": 2190,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "f8fe72f7b1124f4f",
+      "type": "text",
+      "x": 80,
+      "y": 2294,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 该文献的研究焦点是警报模态与认知负荷，其结论涉及不同警报类型对反应时间和任务表现的影响。文献中完全没有讨论“晕动症缓解策略”或其效果比较，也未就特定VR应用场景的策略选择缺乏实证依据这一问题进行任何论"
+    },
+    {
+      "id": "cc1a695fc3704f6a",
+      "type": "file",
+      "file": "素材文档/Psychophysiology_-_2010_-_Klingner_-_Effects_of_visual_and_verbal_presentation_on_cognitive_load_in_vigilance__memory__and.md",
+      "x": 80,
+      "y": 2370,
+      "width": 320,
+      "height": 100
+    },
+    {
+      "id": "e09bf9d5c823443b",
+      "type": "text",
+      "x": 80,
+      "y": 2474,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:2] not_addressed — 本文的研究主题是不同呈现模式（听觉 vs. 视觉）对认知负荷和任务表现的影响，测量指标是瞳孔扩张和任务准确率。全文未提及任何关于“晕动症缓解策略”、“VR应用场景”或针对这些场景的“策略选择”相关内容"
+    },
+    {
+      "id": "b970d9c558174e8d",
+      "type": "file",
+      "file": "素材文档/Fast_or_Safe_How_Performance_Objectives_DetermineModality_Output_Choices_While_Interacting_on_the_Move.md",
+      "x": 80,
+      "y": 2550,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "07c4d71b9e6548b3",
+      "type": "text",
+      "x": 80,
+      "y": 2654,
+      "width": 320,
+      "height": 60,
+      "text": "[强度:4] indirect_support — 文献结论表明，当用户了解不同模态（音频与视觉）的性能特征（如速度与安全性）后，其选择会基于任务优先级。这间接论证了，如果没有对策略效果（如本文中的干扰程度与任务时间）的直接比较数据，用户或设计者就无法"
+    }
+  ],
+  "edges": []
+}
