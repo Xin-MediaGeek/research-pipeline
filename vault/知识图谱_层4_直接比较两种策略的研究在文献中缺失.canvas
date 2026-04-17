@@ -1,7 +1,7 @@
 {
   "nodes": [
     {
-      "id": "fe8ea90d2d9e4ae6",
+      "id": "90a4279daf1d41ac",
       "type": "text",
       "x": 60,
       "y": 60,
@@ -10,7 +10,7 @@
       "text": "## 层4：直接比较两种策略的研究在文献中缺失"
     },
     {
-      "id": "e33d9bc0cd574b7e",
+      "id": "3b4b11078cfd4b5c",
       "type": "text",
       "x": 60,
       "y": 230,
@@ -19,7 +19,7 @@
       "text": "**方面 A：两类策略均在独立研究中被分别验证，但从未被置于同一实验框架内**\n\"现有文献中不存在在受控条件下对预期性视觉与听觉缓解策略进行直接组间比较的实验研究\""
     },
     {
-      "id": "3c8df5e98d5549ed",
+      "id": "321570ff429f4913",
       "type": "text",
       "x": 60,
       "y": 400,
@@ -29,7 +29,7 @@
       "color": "4"
     },
     {
-      "id": "a318c1beb7db405f",
+      "id": "e7a83cfe8ef141a6",
       "type": "text",
       "x": 60,
       "y": 485,
@@ -39,7 +39,7 @@
       "color": "4"
     },
     {
-      "id": "46da75476d9f46a6",
+      "id": "fe11b4a10fa04d95",
       "type": "text",
       "x": 60,
       "y": 570,
@@ -49,7 +49,7 @@
       "color": "1"
     },
     {
-      "id": "6b735c50f6a74851",
+      "id": "4de7dd0affa84861",
       "type": "text",
       "x": 60,
       "y": 655,
@@ -59,7 +59,7 @@
       "color": "4"
     },
     {
-      "id": "920422210da4454f",
+      "id": "1f3f93766b6a4537",
       "type": "text",
       "x": 390,
       "y": 230,
@@ -68,7 +68,7 @@
       "text": "**方面 B：缺乏比较数据导致策略选择缺乏实证依据**\n\"在无法直接比较两种策略的晕动症缓解效果与任务表现代价的情况下，针对特定 VR 应用场景的策略选择无法基于实证…"
     },
     {
-      "id": "dab70c0c9afc4feb",
+      "id": "4f80865152ef41cd",
       "type": "text",
       "x": 390,
       "y": 400,
@@ -80,55 +80,55 @@
   ],
   "edges": [
     {
-      "id": "23fdab0c2ebc47a6",
-      "fromNode": "fe8ea90d2d9e4ae6",
-      "toNode": "e33d9bc0cd574b7e",
+      "id": "fd7db08d04d04ba5",
+      "fromNode": "90a4279daf1d41ac",
+      "toNode": "3b4b11078cfd4b5c",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "a3675c5e7eb34288",
-      "fromNode": "e33d9bc0cd574b7e",
-      "toNode": "3c8df5e98d5549ed",
+      "id": "df81cfa3ed3942dd",
+      "fromNode": "3b4b11078cfd4b5c",
+      "toNode": "321570ff429f4913",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "fa7f2b9e5c6d4771",
-      "fromNode": "e33d9bc0cd574b7e",
-      "toNode": "a318c1beb7db405f",
+      "id": "cb604b8169d2474d",
+      "fromNode": "3b4b11078cfd4b5c",
+      "toNode": "e7a83cfe8ef141a6",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "0f2714f4ffd842d4",
-      "fromNode": "e33d9bc0cd574b7e",
-      "toNode": "46da75476d9f46a6",
+      "id": "08ef072a9dab4503",
+      "fromNode": "3b4b11078cfd4b5c",
+      "toNode": "fe11b4a10fa04d95",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "75dafc386c174fda",
-      "fromNode": "e33d9bc0cd574b7e",
-      "toNode": "6b735c50f6a74851",
+      "id": "9f606e22af7d4bca",
+      "fromNode": "3b4b11078cfd4b5c",
+      "toNode": "4de7dd0affa84861",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "47f132a7f12d4299",
-      "fromNode": "fe8ea90d2d9e4ae6",
-      "toNode": "920422210da4454f",
+      "id": "560154f616c644c0",
+      "fromNode": "90a4279daf1d41ac",
+      "toNode": "1f3f93766b6a4537",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "286e24c86499411b",
-      "fromNode": "920422210da4454f",
-      "toNode": "dab70c0c9afc4feb",
+      "id": "2a5c99010ed54368",
+      "fromNode": "1f3f93766b6a4537",
+      "toNode": "4f80865152ef41cd",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"

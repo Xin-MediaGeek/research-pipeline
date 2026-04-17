@@ -1,7 +1,7 @@
 {
   "nodes": [
     {
-      "id": "815ce20482f04937",
+      "id": "22e48fdb5be946f6",
       "type": "text",
       "x": 60,
       "y": 60,
@@ -10,7 +10,7 @@
       "text": "## 层1：VR 晕动症是一个具有实际影响的持续性问题"
     },
     {
-      "id": "03bf356f23984e81",
+      "id": "27ba40793d9d4963",
       "type": "text",
       "x": 60,
       "y": 230,
@@ -19,7 +19,7 @@
       "text": "**方面 A：VR 晕动症的发生率与诱发条件**\n\"在包含被动运动的 VR 任务中，晕动症的发生率足以对实验或应用场景构成系统性干扰\""
     },
     {
-      "id": "76dda2e1f9994fa8",
+      "id": "bfcfeef7d7db4dc0",
       "type": "text",
       "x": 60,
       "y": 400,
@@ -29,7 +29,7 @@
       "color": "4"
     },
     {
-      "id": "0ad727236f334672",
+      "id": "2b61f60f36ea40bd",
       "type": "text",
       "x": 60,
       "y": 485,
@@ -39,7 +39,7 @@
       "color": "1"
     },
     {
-      "id": "900ff67569314068",
+      "id": "c5c96b6331164022",
       "type": "text",
       "x": 60,
       "y": 570,
@@ -49,7 +49,7 @@
       "color": "4"
     },
     {
-      "id": "198786f822064c6e",
+      "id": "3064036757034b41",
       "type": "text",
       "x": 60,
       "y": 655,
@@ -59,7 +59,7 @@
       "color": "1"
     },
     {
-      "id": "43db930893d94fee",
+      "id": "d7f7d7b6a4194152",
       "type": "text",
       "x": 60,
       "y": 740,
@@ -69,7 +69,7 @@
       "color": "1"
     },
     {
-      "id": "e9e2867ab921410b",
+      "id": "e11663a8d9254ae1",
       "type": "text",
       "x": 60,
       "y": 825,
@@ -79,7 +79,7 @@
       "color": "1"
     },
     {
-      "id": "ce9f27ecd25549a6",
+      "id": "2fb6ae04b1d84204",
       "type": "text",
       "x": 60,
       "y": 910,
@@ -89,7 +89,7 @@
       "color": "4"
     },
     {
-      "id": "0bb044aae60c4987",
+      "id": "a59fa9c61a304235",
       "type": "text",
       "x": 60,
       "y": 995,
@@ -99,7 +99,7 @@
       "color": "1"
     },
     {
-      "id": "f221b743f33847c1",
+      "id": "3c5a318c24664785",
       "type": "text",
       "x": 60,
       "y": 1080,
@@ -109,7 +109,7 @@
       "color": "4"
     },
     {
-      "id": "436176a18a9b45d0",
+      "id": "5ea1c69c86f5449f",
       "type": "text",
       "x": 60,
       "y": 1165,
@@ -119,7 +119,7 @@
       "color": "4"
     },
     {
-      "id": "c1426b0c9c78415a",
+      "id": "992be6650a824884",
       "type": "text",
       "x": 60,
       "y": 1250,
@@ -129,7 +129,7 @@
       "color": "4"
     },
     {
-      "id": "1434bd66e28f4131",
+      "id": "ab81843e545e4049",
       "type": "text",
       "x": 60,
       "y": 1335,
@@ -139,7 +139,7 @@
       "color": "1"
     },
     {
-      "id": "ffa81784868f44f1",
+      "id": "e51ed798a1674a8c",
       "type": "text",
       "x": 60,
       "y": 1420,
@@ -149,7 +149,7 @@
       "color": "4"
     },
     {
-      "id": "f50f42288e824662",
+      "id": "12268b467b394fb4",
       "type": "text",
       "x": 60,
       "y": 1505,
@@ -159,7 +159,7 @@
       "color": "4"
     },
     {
-      "id": "3cc5a59883644d02",
+      "id": "ee1b93847dd34464",
       "type": "text",
       "x": 60,
       "y": 1590,
@@ -169,7 +169,7 @@
       "color": "1"
     },
     {
-      "id": "ff0317f3c09f4fde",
+      "id": "4d07ed0a32bb4b46",
       "type": "text",
       "x": 60,
       "y": 1675,
@@ -179,7 +179,7 @@
       "color": "4"
     },
     {
-      "id": "688ea9c526e04393",
+      "id": "ff805ec980834deb",
       "type": "text",
       "x": 60,
       "y": 1760,
@@ -189,7 +189,7 @@
       "color": "1"
     },
     {
-      "id": "be77af1cb130421b",
+      "id": "16d7508ac1d14d33",
       "type": "text",
       "x": 60,
       "y": 1845,
@@ -199,7 +199,7 @@
       "color": "1"
     },
     {
-      "id": "7029fa9224d6470d",
+      "id": "f56cd184a5084db9",
       "type": "text",
       "x": 60,
       "y": 1930,
@@ -209,7 +209,7 @@
       "color": "1"
     },
     {
-      "id": "1e5f36a41a844e75",
+      "id": "6541332983cd4f00",
       "type": "text",
       "x": 390,
       "y": 230,
@@ -218,7 +218,7 @@
       "text": "**方面 B：对任务表现与用户体验的负面影响**\n\"VR 晕动症会显著降低用户的任务完成质量和主观体验评分，且两者的受损程度存在可量化的相关关系\""
     },
     {
-      "id": "44586ee9e54b499f",
+      "id": "6e7d952704414485",
       "type": "text",
       "x": 390,
       "y": 400,
@@ -228,7 +228,7 @@
       "color": "1"
     },
     {
-      "id": "28b35b77ad664f49",
+      "id": "c6de02ebb0154e89",
       "type": "text",
       "x": 390,
       "y": 485,
@@ -238,7 +238,7 @@
       "color": "1"
     },
     {
-      "id": "46130c2ee54c4740",
+      "id": "ae0da80168ea498f",
       "type": "text",
       "x": 390,
       "y": 570,
@@ -248,7 +248,7 @@
       "color": "4"
     },
     {
-      "id": "19e65ae8cb5c4ffd",
+      "id": "3dd2923a095a4271",
       "type": "text",
       "x": 390,
       "y": 655,
@@ -258,7 +258,7 @@
       "color": "2"
     },
     {
-      "id": "1a10a28976dc432e",
+      "id": "836267d2dc374cfe",
       "type": "text",
       "x": 390,
       "y": 740,
@@ -268,7 +268,7 @@
       "color": "1"
     },
     {
-      "id": "3ac64bfa818a481b",
+      "id": "c6a45a6734da4d22",
       "type": "text",
       "x": 390,
       "y": 825,
@@ -278,7 +278,7 @@
       "color": "1"
     },
     {
-      "id": "5a83dec8bfc044fd",
+      "id": "e907590d67b647e0",
       "type": "text",
       "x": 390,
       "y": 910,
@@ -288,7 +288,7 @@
       "color": "1"
     },
     {
-      "id": "d96827888a5342be",
+      "id": "29ffff8064424b6c",
       "type": "text",
       "x": 390,
       "y": 995,
@@ -298,7 +298,7 @@
       "color": "4"
     },
     {
-      "id": "1e9fc8a4a0354a4b",
+      "id": "2d70cd5576584a41",
       "type": "text",
       "x": 390,
       "y": 1080,
@@ -308,7 +308,7 @@
       "color": "4"
     },
     {
-      "id": "1af4779d33964e6d",
+      "id": "6cf452b82b28448d",
       "type": "text",
       "x": 390,
       "y": 1165,
@@ -318,7 +318,7 @@
       "color": "4"
     },
     {
-      "id": "b0144c70b33c40c7",
+      "id": "fff3053618af43c8",
       "type": "text",
       "x": 390,
       "y": 1250,
@@ -328,7 +328,7 @@
       "color": "4"
     },
     {
-      "id": "cd109b6277db4873",
+      "id": "1398a69644a34d02",
       "type": "text",
       "x": 390,
       "y": 1335,
@@ -338,7 +338,7 @@
       "color": "4"
     },
     {
-      "id": "f66d64494b1742aa",
+      "id": "cd719fbcda724a2c",
       "type": "text",
       "x": 390,
       "y": 1420,
@@ -348,7 +348,7 @@
       "color": "1"
     },
     {
-      "id": "f327ec9ebd9c4b72",
+      "id": "3dc7bbe60e78458d",
       "type": "text",
       "x": 390,
       "y": 1505,
@@ -358,7 +358,7 @@
       "color": "1"
     },
     {
-      "id": "8f744eb02b8a445b",
+      "id": "ecb9a9b4fa644555",
       "type": "text",
       "x": 720,
       "y": 230,
@@ -367,7 +367,7 @@
       "text": "**方面 C：现有主流缓解方案的固有局限**\n\"视场角限制等现有方案在降低晕动症的同时，会显著损害空间感知能力或任务沉浸感，存在不可忽视的效能代价\""
     },
     {
-      "id": "fc7156be2bcf4c53",
+      "id": "51d0ac40e3d94979",
       "type": "text",
       "x": 720,
       "y": 400,
@@ -377,7 +377,7 @@
       "color": "1"
     },
     {
-      "id": "c1857a0c6916462f",
+      "id": "3d49831bc9ee490a",
       "type": "text",
       "x": 720,
       "y": 485,
@@ -387,7 +387,7 @@
       "color": "1"
     },
     {
-      "id": "92c162b746a84f9f",
+      "id": "754dc76829b24dea",
       "type": "text",
       "x": 720,
       "y": 570,
@@ -397,7 +397,7 @@
       "color": "1"
     },
     {
-      "id": "c5605649f5bd4b9b",
+      "id": "676c71156cb14314",
       "type": "text",
       "x": 720,
       "y": 655,
@@ -407,7 +407,7 @@
       "color": "1"
     },
     {
-      "id": "c75df9c8e91f45b8",
+      "id": "5d81c78f956b4cb7",
       "type": "text",
       "x": 720,
       "y": 740,
@@ -417,7 +417,7 @@
       "color": "4"
     },
     {
-      "id": "8ff8cac398bf4eba",
+      "id": "d3a54aac24744398",
       "type": "text",
       "x": 720,
       "y": 825,
@@ -427,7 +427,7 @@
       "color": "4"
     },
     {
-      "id": "645c05a2b7964673",
+      "id": "b6682c10633e44ad",
       "type": "text",
       "x": 720,
       "y": 910,
@@ -437,7 +437,7 @@
       "color": "1"
     },
     {
-      "id": "71ff5e0e46224863",
+      "id": "ffe08c05423645ea",
       "type": "text",
       "x": 720,
       "y": 995,
@@ -449,350 +449,350 @@
   ],
   "edges": [
     {
-      "id": "480d0367f3234603",
-      "fromNode": "815ce20482f04937",
-      "toNode": "03bf356f23984e81",
+      "id": "a0a8abb43ac94e5f",
+      "fromNode": "22e48fdb5be946f6",
+      "toNode": "27ba40793d9d4963",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "514d3760613148d1",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "76dda2e1f9994fa8",
+      "id": "705649b7ca13495a",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "bfcfeef7d7db4dc0",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "bd756048beef4a86",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "0ad727236f334672",
+      "id": "16a3d2e72e0c4873",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "2b61f60f36ea40bd",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "8966a60dc6c847bf",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "900ff67569314068",
+      "id": "7c47b0771ff24509",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "c5c96b6331164022",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "4005ae305621487a",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "198786f822064c6e",
+      "id": "e4e476d70cb24cf7",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "3064036757034b41",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "7ca57a9770c94811",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "43db930893d94fee",
+      "id": "a0bdc0126dd648ef",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "d7f7d7b6a4194152",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "da4b6a3d1c9f489d",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "e9e2867ab921410b",
+      "id": "a98288118acc4493",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "e11663a8d9254ae1",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "3f986b8297d549b8",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "ce9f27ecd25549a6",
+      "id": "98454ff16efb48c9",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "2fb6ae04b1d84204",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "993c469c20974bd1",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "0bb044aae60c4987",
+      "id": "bed5a3e25fa149e0",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "a59fa9c61a304235",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "d603aee451d54af4",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "f221b743f33847c1",
+      "id": "9bc50638975a4726",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "3c5a318c24664785",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "219d741fbf334794",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "436176a18a9b45d0",
+      "id": "65d7bb12a44146bf",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "5ea1c69c86f5449f",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "435a90a4966244e4",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "c1426b0c9c78415a",
+      "id": "3506a69daf544a92",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "992be6650a824884",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "f645d261209d4b4b",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "1434bd66e28f4131",
+      "id": "eb110d12dca64f8f",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "ab81843e545e4049",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "4979eb301cf448dc",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "ffa81784868f44f1",
+      "id": "46ac63fe683c4a9e",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "e51ed798a1674a8c",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "1b02343920ca481f",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "f50f42288e824662",
+      "id": "5c71b5f387ac46dd",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "12268b467b394fb4",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "868a7666ce1141cc",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "3cc5a59883644d02",
+      "id": "01c4d27e8aa64031",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "ee1b93847dd34464",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "a9403d4e16914893",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "ff0317f3c09f4fde",
+      "id": "3d640536144a4942",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "4d07ed0a32bb4b46",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "b289c494b13449b9",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "688ea9c526e04393",
+      "id": "0c5ea5e3b73c4926",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "ff805ec980834deb",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "b4193bd000554385",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "be77af1cb130421b",
+      "id": "3d99fe1d67e247b4",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "16d7508ac1d14d33",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "f6e0db4c2f08450e",
-      "fromNode": "03bf356f23984e81",
-      "toNode": "7029fa9224d6470d",
+      "id": "61b4360ea9694b2e",
+      "fromNode": "27ba40793d9d4963",
+      "toNode": "f56cd184a5084db9",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "ec712b61666b4a3a",
-      "fromNode": "815ce20482f04937",
-      "toNode": "1e5f36a41a844e75",
+      "id": "6c4465fe4c3245a6",
+      "fromNode": "22e48fdb5be946f6",
+      "toNode": "6541332983cd4f00",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "32b03100fcec43db",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "44586ee9e54b499f",
+      "id": "63d6f76e9ff744e5",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "6e7d952704414485",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "fa81b703343f4f07",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "28b35b77ad664f49",
+      "id": "419d60d8a3344ee9",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "c6de02ebb0154e89",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "c79c975dad8f4b33",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "46130c2ee54c4740",
+      "id": "7b80c088437849e6",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "ae0da80168ea498f",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "b355cabe80d14458",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "19e65ae8cb5c4ffd",
+      "id": "50e75d2d57d34e93",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "3dd2923a095a4271",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "2"
     },
     {
-      "id": "f3b83a1076474137",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "1a10a28976dc432e",
+      "id": "042d658727ce445d",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "836267d2dc374cfe",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "15a2b8ccee57416a",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "3ac64bfa818a481b",
+      "id": "5d56802b987347dd",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "c6a45a6734da4d22",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "a8e61155c41e49f4",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "5a83dec8bfc044fd",
+      "id": "8eaf2532e5af4e9e",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "e907590d67b647e0",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "87fc98770e2d4dc8",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "d96827888a5342be",
+      "id": "ac78e9e69df3490f",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "29ffff8064424b6c",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "af02c65725ad4bb6",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "1e9fc8a4a0354a4b",
+      "id": "4e4e8f07211f46b1",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "2d70cd5576584a41",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "462dc0fc6123420e",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "1af4779d33964e6d",
+      "id": "a5c8f14517014114",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "6cf452b82b28448d",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "4120cc4929a8476c",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "b0144c70b33c40c7",
+      "id": "d55dbbc5bb5b4944",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "fff3053618af43c8",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "6197a7a68bcf4a20",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "cd109b6277db4873",
+      "id": "517e7e45ff32480c",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "1398a69644a34d02",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "7c67aa65818e4245",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "f66d64494b1742aa",
+      "id": "57d5147a8d3c4df6",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "cd719fbcda724a2c",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "5b49233186ac459f",
-      "fromNode": "1e5f36a41a844e75",
-      "toNode": "f327ec9ebd9c4b72",
+      "id": "2c5cf8dbdbeb4715",
+      "fromNode": "6541332983cd4f00",
+      "toNode": "3dc7bbe60e78458d",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "dbc84359e91e46cb",
-      "fromNode": "815ce20482f04937",
-      "toNode": "8f744eb02b8a445b",
+      "id": "cd15f86fd7934f46",
+      "fromNode": "22e48fdb5be946f6",
+      "toNode": "ecb9a9b4fa644555",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "c0dea3918e3342c1",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "fc7156be2bcf4c53",
+      "id": "f77910c5cf7b4fc5",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "51d0ac40e3d94979",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "326ef24891844390",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "c1857a0c6916462f",
+      "id": "9e7f0f798c284c71",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "3d49831bc9ee490a",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "6e73ef9802bf46df",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "92c162b746a84f9f",
+      "id": "4ee219541c2a4b90",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "754dc76829b24dea",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "f472848782244d80",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "c5605649f5bd4b9b",
+      "id": "c0e14bb152ae4e0a",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "676c71156cb14314",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "5e3e5bdea064478b",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "c75df9c8e91f45b8",
+      "id": "b50e92fada164de5",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "5d81c78f956b4cb7",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "5fcdc76d33de43d9",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "8ff8cac398bf4eba",
+      "id": "f99f3c7065fd409d",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "d3a54aac24744398",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "d5b9524880974eae",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "645c05a2b7964673",
+      "id": "4a4adebf00fe42b9",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "b6682c10633e44ad",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "1"
     },
     {
-      "id": "c4a5ec74f3f543fb",
-      "fromNode": "8f744eb02b8a445b",
-      "toNode": "71ff5e0e46224863",
+      "id": "60e6038540d14423",
+      "fromNode": "ecb9a9b4fa644555",
+      "toNode": "ffe08c05423645ea",
       "fromSide": "bottom",
       "toSide": "top",
       "color": "4"
