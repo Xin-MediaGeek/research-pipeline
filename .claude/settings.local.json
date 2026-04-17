@@ -6,7 +6,8 @@
       "Bash(python -c \"from utils.api_clients import search_all_databases; from utils.ris_parser import parse_ris_file; print\\('OK'\\)\")",
       "Bash(python -c ' *)",
       "Bash(python -m py_compile app.py modules/m0_scope.py modules/m1_materials_box.py modules/m2_placement.py modules/m2_5_metadata.py modules/m3_vault.py utils/api_clients.py utils/pdf_extractor.py utils/obsidian_writer.py utils/checkpoint.py)",
-      "Bash(python -m py_compile modules/m0_scope.py)"
+      "Bash(python -m py_compile modules/m0_scope.py)",
+      "Bash(python -m py_compile utils/pdf_extractor.py utils/obsidian_writer.py utils/canvas_generator.py modules/m4_evidence.py modules/m5_reports.py modules/m6_knowledge_graph.py app.py)"
     ]
   }
 }
