@@ -3,76 +3,88 @@ import os
 import streamlit as st
 
 from utils.api_clients import load_env
-from utils.checkpoint import get_pipeline_status
-from modules.m2_screening import get_m2_overall_status
+from utils.checkpoint import load_checkpoint
 
 load_env()
 os.makedirs("checkpoints", exist_ok=True)
 
-st.set_page_config(page_title="研究可行性与必要性评估", layout="wide")
-st.title("研究可行性与必要性评估")
+st.set_page_config(page_title="研究 Pipeline V3.1", layout="wide")
+st.title("研究 Pipeline V3.1")
 
 # ---------------------------------------------------------------------------
-# Module registry: (sidebar label, checkpoint filename)
+# Module registry: (sidebar label, checkpoint filename, completed statuses)
 # ---------------------------------------------------------------------------
 MODULES = [
-    ("M0 搜索标准",   "m0_search_criteria.json"),
-    ("M1 逻辑链",     "m1_logic_chain.json"),
-    ("M2 文献检索",   "m2_search.json"),
-    ("M3 PDF下载",    "m3_pdf.json"),
-    ("M4 证据提取",   "m4_evidence.json"),
-    ("M5 逻辑评估",   "m5_assessment.json"),
-    ("M6 报告生成",   "m6_report.json"),
+    ("M0 定义范围",   "m0_scope.json",         ["completed"]),
+    ("M1 素材箱",     "m1_materials_box.json",  ["completed"]),
+    ("M2 放置素材",   "m2_placement.json",       ["confirmed"]),
+    ("M2.5 元数据",   "m2_5_metadata.json",      ["confirmed"]),
+    ("M3 Vault骨架",  "m3_vault.json",           ["completed"]),
 ]
 
-STATUS_DOT = {
-    "completed":       "🟢",
-    "candidates_ready":"🟢",
-    "draft":           "🟡",
-    "pending":         "🟡",
-    "rolled_back":     "🟡",
-    "unreadable":      "🟡",
-}
+
+def _dot(status: str, done_statuses: list) -> str:
+    if status in done_statuses:
+        return "🟢"
+    if status == "draft":
+        return "🟡"
+    return "⚪"
+
 
 # ---------------------------------------------------------------------------
 # Sidebar
 # ---------------------------------------------------------------------------
-pipeline_status = {
-    item["file"]: item["status"]
-    for item in get_pipeline_status("checkpoints")
-}
-# M2 uses per-dimension checkpoints; derive its status separately
-pipeline_status["m2_search.json"] = get_m2_overall_status()
+statuses = {fname: load_checkpoint(f"checkpoints/{fname}").get("status", "pending") for _, fname, _ in MODULES}
 
 with st.sidebar:
     st.subheader("流程状态")
-    for label, fname in MODULES:
-        status = pipeline_status.get(fname, "not_started")
-        dot = STATUS_DOT.get(status, "⚪")
-        st.markdown(f"{dot} {label}")
+    for label, fname, done_statuses in MODULES:
+        st.markdown(f"{_dot(statuses[fname], done_statuses)} {label}")
 
     st.divider()
 
     page = st.radio(
         "导航",
-        options=[label for label, _ in MODULES],
+        options=[label for label, _, _ in MODULES],
         label_visibility="collapsed",
     )
 
 # ---------------------------------------------------------------------------
+# Gate: check if previous module is complete before rendering
+# ---------------------------------------------------------------------------
+def _prev_complete(idx: int) -> bool:
+    if idx == 0:
+        return True
+    _, prev_fname, prev_done = MODULES[idx - 1]
+    return statuses[prev_fname] in prev_done
+
+
+page_idx = next(i for i, (label, _, _) in enumerate(MODULES) if label == page)
+
+if not _prev_complete(page_idx):
+    prev_label = MODULES[page_idx - 1][0]
+    st.warning(f"请先完成「{prev_label}」后再进入此步骤。")
+    st.stop()
+
+# ---------------------------------------------------------------------------
 # Route
 # ---------------------------------------------------------------------------
-if page == "M0 搜索标准":
-    from modules.m0_criteria import render_m0
+if page == "M0 定义范围":
+    from modules.m0_scope import render_m0
     render_m0()
 
-elif page == "M1 逻辑链":
-    from modules.m1_logic_chain import render_m1
+elif page == "M1 素材箱":
+    from modules.m1_materials_box import render_m1
     render_m1()
 
-elif page == "M2 文献检索":
-    from modules.m2_screening import render_m2
+elif page == "M2 放置素材":
+    from modules.m2_placement import render_m2
     render_m2()
 
-else:
-    st.info("该模块尚未开发")
+elif page == "M2.5 元数据":
+    from modules.m2_5_metadata import render_m2_5
+    render_m2_5()
+
+elif page == "M3 Vault骨架":
+    from modules.m3_vault import render_m3
+    render_m3()

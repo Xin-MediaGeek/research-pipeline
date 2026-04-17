@@ -3,6 +3,6 @@ anthropic
 openai
 requests
 PyMuPDF
-rispy
 python-dotenv
 pyyaml
+python-docx
