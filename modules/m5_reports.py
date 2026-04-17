@@ -81,7 +81,7 @@ def render_m5():
                 else:
                     with st.spinner(f"正在生成 {layer_id} 报告…"):
                         prompt = _load_prompt("layer_report").format(layer_doc_content=layer_doc)
-                        report_body = call_llm("reasoning", prompt)
+                        report_body = call_llm("m5_report", prompt)
                         full_content = f"# {layer_id}: {layer_name} — 逻辑评估报告\n\n{report_body}"
                         write_report_doc(vault_path, report_file, full_content)
                         if layer_id not in payload.setdefault("layers_done", []):
@@ -122,7 +122,7 @@ def render_m5():
                         research_direction=scope.get("research_direction", ""),
                         layer_summaries=layer_summaries,
                     )
-                    report_body = call_llm("reasoning", prompt)
+                    report_body = call_llm("m5_report", prompt)
                     write_report_doc(vault_path, "全逻辑链报告.md", f"# 全逻辑链报告\n\n{report_body}")
                     payload["full_report_done"] = True
                     save_checkpoint(CHECKPOINT, {"status": "completed", "payload": payload})

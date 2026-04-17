@@ -1,5 +1,7 @@
 import json
 import os
+import subprocess
+import sys
 
 import streamlit as st
 
@@ -115,10 +117,20 @@ def render_m2():
                 st.markdown(f"### 方面 {letter}：{asp_name}")
                 st.caption(f"待证命题：{claim}")
 
-                col_refresh, _ = st.columns([1, 5])
+                col_refresh, col_open, _ = st.columns([1, 1, 4])
                 with col_refresh:
                     refresh_key = f"refresh_{layer_id}_{asp_id}"
                     st.button("🔄 刷新扫描", key=refresh_key)
+                with col_open:
+                    if st.button("📂 打开文件夹", key=f"open_{layer_id}_{asp_id}"):
+                        abs_dir = os.path.abspath(asp_dir)
+                        os.makedirs(abs_dir, exist_ok=True)
+                        if sys.platform == "win32":
+                            subprocess.Popen(["explorer", abs_dir])
+                        elif sys.platform == "darwin":
+                            subprocess.Popen(["open", abs_dir])
+                        else:
+                            subprocess.Popen(["xdg-open", abs_dir])
 
                 files = _scan_directory(asp_dir)
                 if files:

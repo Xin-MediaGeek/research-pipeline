@@ -6,9 +6,9 @@ from dotenv import load_dotenv
 _config_cache = None
 
 
-def load_config() -> dict:
+def load_config(force_reload: bool = False) -> dict:
     global _config_cache
-    if _config_cache is None:
+    if _config_cache is None or force_reload:
         config_path = os.path.join(os.path.dirname(__file__), "..", "config.yaml")
         with open(config_path, "r", encoding="utf-8") as f:
             _config_cache = yaml.safe_load(f)

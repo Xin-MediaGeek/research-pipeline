@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "9e10909507c43197",
+    "type": "split",
+    "children": [
+      {
+        "id": "4370b2d2d952f101",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ac1e15deba4c6649",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "知识图谱_层4_直接比较两种策略的研究在文献中缺失.canvas",
+                "viewState": {
+                  "x": 502.0563264527633,
+                  "y": 343.4440280669037,
+                  "zoom": -0.72300045231855
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "知识图谱_层4_直接比较两种策略的研究在文献中缺失"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "70ab2038dc8da0a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "f73f6e30612549a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43cee61590b1d27c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "756137d193731c5f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "d0c5c6ffc8c103d5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "efcedd1064c600a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "c071346b0b0b0ea3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cec01b6d73b6cdaa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "知识图谱_层4_直接比较两种策略的研究在文献中缺失.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "知识图谱_层4_直接比较两种策略的研究在文献中缺失 的反向链接列表"
+            }
+          },
+          {
+            "id": "ebc99c955caa5f27",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "知识图谱_层4_直接比较两种策略的研究在文献中缺失.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "知识图谱_层4_直接比较两种策略的研究在文献中缺失 的出链列表"
+            }
+          },
+          {
+            "id": "c6f8f6edb42ffda3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c095680ec7095f72",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "778f224582a5309d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "知识图谱_层4_直接比较两种策略的研究在文献中缺失.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "知识图谱_层4_直接比较两种策略的研究在文献中缺失 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "ac1e15deba4c6649",
+  "lastOpenFiles": [
+    "知识图谱_层1_VR 晕动症是一个具有实际影响的持续性问题.canvas",
+    "知识图谱_层2_基于预期性感觉线索的缓解机制具有理论依据.canvas",
+    "知识图谱_层3_两种模态在感觉整合机制上存在本质差异.canvas",
+    "知识图谱_层4_直接比较两种策略的研究在文献中缺失.canvas",
+    "00_工作流总览.md",
+    "Aalim_Makani_-_The_presence_of_an_avatar_can_reduce_cybersickness_in_Virtual_Reality_[2024.md",
+    "逻辑链/层1_VR 晕动症是一个具有实际影响的持续性问题.md",
+    "逻辑链/层2_基于预期性感觉线索的缓解机制具有理论依据.md",
+    "逻辑链/层3_两种模态在感觉整合机制上存在本质差异.md",
+    "逻辑链/层4_直接比较两种策略的研究在文献中缺失.md",
+    "逻辑链/研究方向：音频与视觉的比较：VR任务中不同模态的网络晕动症（Cybersickness）缓解策略对任.md",
+    "报告/全逻辑链报告.md"
+  ]
+}

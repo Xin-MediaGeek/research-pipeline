@@ -127,7 +127,7 @@ def _run_extraction(paper, layer, vault_path, matrix):
             break
 
     sections_block = "\n\n".join(
-        f"[{s['section']}]\n{s['text'][:3000]}" for s in segments[:8]
+        f"[{s['section']}]\n{s['text'][:2000]}" for s in segments[:5]
     )
     aspects_block = "\n".join(
         f"- 方面 {asp.get('id','').split('-')[-1]}（{asp.get('name','')}）：{asp.get('claim','')}"

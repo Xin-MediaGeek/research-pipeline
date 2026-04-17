@@ -113,18 +113,30 @@ def _extract_pdf(file_path: str) -> dict:
         if raw_author:
             meta["authors"] = [a.strip() for a in re.split(r"[;,]", raw_author) if a.strip()]
 
-        # Fallback: parse first page text
-        if not meta["title"] and doc.page_count > 0:
-            page_text = doc[0].get_text()[:3000]
-            lines = [l.strip() for l in page_text.splitlines() if l.strip()]
-            if lines:
-                meta["title"] = lines[0]
-            if not meta["authors"]:
-                meta["authors"] = _heuristic_authors(lines[1:10])
+        # Read first 2 pages of text for fallback extraction
+        first_pages_text = ""
+        for pg_idx in range(min(2, doc.page_count)):
+            first_pages_text += doc[pg_idx].get_text()
 
-        # Extract year from filename or text
+        page_text = first_pages_text[:4000]
+        lines = [l.strip() for l in page_text.splitlines() if l.strip()]
+
+        if not meta["title"] and lines:
+            meta["title"] = lines[0]
+        if not meta["authors"]:
+            meta["authors"] = _heuristic_authors(lines[1:15])
+
+        # Extract DOI from text (pattern: 10.XXXX/...)
+        doi_match = re.search(r"\b(10\.\d{4,}/[^\s\]>\"']+)", page_text)
+        if doi_match:
+            meta["doi"] = doi_match.group(1).rstrip(".,)")
+
+        # Extract year from filename or metadata creation date
         if not meta["year"]:
-            meta["year"] = _extract_year(file_path + " " + (doc.metadata.get("creationDate") or ""))
+            meta["year"] = _extract_year(file_path + " " + (info.get("creationDate") or ""))
+        # If still no year, try page text
+        if not meta["year"]:
+            meta["year"] = _extract_year(page_text)
 
         doc.close()
     except Exception:
@@ -187,10 +199,19 @@ def _extract_docx(file_path: str) -> dict:
 
 def _heuristic_authors(lines: list) -> list:
     """Guess author line from early page lines."""
-    patterns = [r"著", r"et al", r"[A-Z][a-z]+,\s*[A-Z]", r"@"]
+    patterns = [
+        r"著", r"et al\.?", r"[A-Z][a-z]+,\s*[A-Z]\.", r"@",
+        r"[A-Z]\.\s*[A-Z][a-z]+",  # initials like "J. Smith"
+        r"[A-Z][a-z]+\s+[A-Z][a-z]+,",  # "John Smith,"
+    ]
     for line in lines:
+        # Skip lines that look like titles, affiliations, or journal names
+        if len(line) > 120 or re.search(r"University|Institute|Department|Journal|Conference", line, re.I):
+            continue
         if any(re.search(p, line) for p in patterns):
-            return [a.strip() for a in re.split(r"[;,&]", line) if a.strip()]
+            parts = [a.strip() for a in re.split(r"[;,&]|and ", line) if a.strip()]
+            if 1 <= len(parts) <= 12:
+                return parts
     return []
 
 

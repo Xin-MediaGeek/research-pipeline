@@ -76,6 +76,63 @@ def _clear_layer_widget_keys() -> None:
         del st.session_state[k]
 
 
+_TEMPLATE_EXAMPLE = """\
+研究方向：在此填写研究方向名称
+描述：在此填写研究背景（可选）
+
+---层1 层名称---
+A 方面名称 | 待证命题（一句话）
+B 方面名称 | 待证命题（一句话）
+
+---层2 层名称---
+A 方面名称 | 待证命题
+B 方面名称 | 待证命题
+C 方面名称 | 待证命题\
+"""
+
+
+def _parse_template(text: str) -> dict | None:
+    import re
+    result = {"research_direction": "", "description": "", "layers": []}
+    current_layer = None
+
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+
+        # Research direction
+        m = re.match(r"研究方向[：:]\s*(.+)", line)
+        if m:
+            result["research_direction"] = m.group(1).strip()
+            continue
+
+        # Description
+        m = re.match(r"描述[：:]\s*(.+)", line)
+        if m:
+            result["description"] = m.group(1).strip()
+            continue
+
+        # Layer header: ---层N 名称--- or == 层N 名称 ==
+        m = re.match(r"^[-=]{2,}\s*层\d*\s+(.+?)\s*[-=]{2,}$", line)
+        if m:
+            current_layer = {"id": "", "name": m.group(1).strip(), "description": "", "aspects": []}
+            result["layers"].append(current_layer)
+            continue
+
+        # Aspect: "A 名称 | 命题"
+        if current_layer:
+            m = re.match(r"^([A-Z])\s+(.+?)\s*[|｜]\s*(.+)$", line)
+            if m:
+                current_layer["aspects"].append({
+                    "id": "", "name": m.group(2).strip(), "claim": m.group(3).strip(),
+                })
+
+    if not result["research_direction"] and not result["layers"]:
+        return None
+    return result
+
+
 def render_m0():
     st.header("M0 · 定义研究范围（Step 1）")
 
@@ -88,6 +145,25 @@ def render_m0():
 
     if cp.get("status") == "completed":
         st.success("✅ 范围已保存并确认。如需修改，请在下方编辑后重新保存。")
+
+    # ── 模板快速导入 ──
+    with st.expander("📋 从模板快速填入（可选）", expanded=False):
+        st.caption("按格式填写后点击「解析」，内容会自动填入下方表单（已有内容将被覆盖）。")
+        tmpl = st.text_area("模板", value=_TEMPLATE_EXAMPLE, height=240, key="m0_template_input")
+        if st.button("⚡ 解析并填入", key="m0_parse_template"):
+            parsed = _parse_template(tmpl)
+            if parsed:
+                _sync_widgets_to_scope(scope)
+                scope.update(parsed)
+                _clear_layer_widget_keys()
+                for k in ["m0_direction", "m0_description"]:
+                    st.session_state.pop(k, None)
+                st.success(f"解析成功：{len(parsed['layers'])} 层，共 {sum(len(l['aspects']) for l in parsed['layers'])} 个方面。")
+                st.rerun()
+            else:
+                st.error("解析失败，请确认格式正确（研究方向行 / ---层N 名称--- / A 方面 | 命题）。")
+
+    st.divider()
 
     # ── 基本信息（用 key= 让 Streamlit 管理状态）──
     if "m0_direction" not in st.session_state:

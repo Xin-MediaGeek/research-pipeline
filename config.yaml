@@ -20,3 +20,9 @@ models:
     base_url: https://api.deepseek.com
     max_tokens: 8192
     temperature: 0.5
+  # M5专用：Anthropic模型，仅在 m5_reports.py 中调用，勿在其他模块使用
+  m5_report:
+    provider: anthropic
+    model: claude-sonnet-4-6
+    max_tokens: 8192
+    temperature: 0.5
