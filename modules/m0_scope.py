@@ -9,17 +9,14 @@ from utils.checkpoint import load_checkpoint, save_checkpoint
 
 CHECKPOINT = "checkpoints/m0_scope.json"
 SCOPE_FILE = "checkpoints/scope_definition.json"
+LETTERS = list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
 
 
 def _load_scope() -> dict:
     if os.path.exists(SCOPE_FILE):
         with open(SCOPE_FILE, "r", encoding="utf-8") as f:
             return json.load(f)
-    return {
-        "research_direction": "",
-        "description": "",
-        "layers": [],
-    }
+    return {"research_direction": "", "description": "", "layers": []}
 
 
 def _save_scope(scope: dict) -> None:
@@ -39,7 +36,7 @@ def _auto_commit(message: str) -> None:
         pass
 
 
-def _validate(scope: dict) -> list[str]:
+def _validate(scope: dict) -> list:
     errors = []
     if not scope.get("research_direction", "").strip():
         errors.append("研究方向名称不能为空")
@@ -58,92 +55,116 @@ def _validate(scope: dict) -> list[str]:
     return errors
 
 
+def _sync_widgets_to_scope(scope: dict) -> None:
+    """将当前 widget session state 值刷回 scope 字典。"""
+    scope["research_direction"] = st.session_state.get("m0_direction", scope.get("research_direction", ""))
+    scope["description"] = st.session_state.get("m0_description", scope.get("description", ""))
+    for i, layer in enumerate(scope.get("layers", [])):
+        layer["id"] = f"层{i+1}"
+        layer["name"] = st.session_state.get(f"layer_name_{i}", layer.get("name", ""))
+        layer["description"] = st.session_state.get(f"layer_desc_{i}", layer.get("description", ""))
+        for j, asp in enumerate(layer.get("aspects", [])):
+            asp["id"] = f"层{i+1}-{LETTERS[j]}"
+            asp["name"] = st.session_state.get(f"asp_name_{i}_{j}", asp.get("name", ""))
+            asp["claim"] = st.session_state.get(f"asp_claim_{i}_{j}", asp.get("claim", ""))
+
+
+def _clear_layer_widget_keys() -> None:
+    """清除所有层/方面的 widget key，让下次渲染用 scope 字典的值作为初始值。"""
+    to_del = [k for k in st.session_state if k.startswith(("layer_", "asp_"))]
+    for k in to_del:
+        del st.session_state[k]
+
+
 def render_m0():
     st.header("M0 · 定义研究范围（Step 1）")
 
-    scope = _load_scope()
-    cp = load_checkpoint(CHECKPOINT)
-    already_completed = cp.get("status") == "completed"
+    # 只在首次进入页面时从磁盘加载
+    if "m0_scope" not in st.session_state:
+        st.session_state.m0_scope = _load_scope()
 
-    if already_completed:
+    scope = st.session_state.m0_scope
+    cp = load_checkpoint(CHECKPOINT)
+
+    if cp.get("status") == "completed":
         st.success("✅ 范围已保存并确认。如需修改，请在下方编辑后重新保存。")
 
-    # ── 基本信息 ──
-    scope["research_direction"] = st.text_input(
-        "研究方向名称",
-        value=scope.get("research_direction", ""),
-    )
-    scope["description"] = st.text_area(
-        "研究方向描述",
-        value=scope.get("description", ""),
-        height=100,
-    )
+    # ── 基本信息（用 key= 让 Streamlit 管理状态）──
+    if "m0_direction" not in st.session_state:
+        st.session_state["m0_direction"] = scope.get("research_direction", "")
+    if "m0_description" not in st.session_state:
+        st.session_state["m0_description"] = scope.get("description", "")
+
+    st.text_input("研究方向名称", key="m0_direction")
+    st.text_area("研究方向描述", height=100, key="m0_description")
 
     st.divider()
     st.subheader("逻辑链结构")
 
-    # ── 层管理 ──
-    layers = scope.get("layers", [])
-    letters = list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+    # 用于捕捉结构操作（在循环内不能直接修改列表）
+    action = None  # ("add_layer" | "del_layer" | "add_asp" | "del_asp", *args)
 
-    new_layers = []
+    layers = scope.get("layers", [])
     for i, layer in enumerate(layers):
         with st.expander(f"层 {i+1}：{layer.get('name', '（未命名）')}", expanded=True):
-            layer["id"] = f"层{i+1}"
-            layer["name"] = st.text_input(
-                f"层 {i+1} 名称", value=layer.get("name", ""), key=f"layer_name_{i}"
-            )
-            layer["description"] = st.text_input(
-                f"层 {i+1} 描述（可选）",
-                value=layer.get("description", ""),
-                key=f"layer_desc_{i}",
-            )
+
+            if f"layer_name_{i}" not in st.session_state:
+                st.session_state[f"layer_name_{i}"] = layer.get("name", "")
+            if f"layer_desc_{i}" not in st.session_state:
+                st.session_state[f"layer_desc_{i}"] = layer.get("description", "")
+
+            st.text_input(f"层 {i+1} 名称", key=f"layer_name_{i}")
+            st.text_input(f"层 {i+1} 描述（可选）", key=f"layer_desc_{i}")
 
             st.markdown("**方面列表**")
             aspects = layer.get("aspects", [])
-            new_aspects = []
             for j, asp in enumerate(aspects):
-                asp["id"] = f"层{i+1}-{letters[j]}"
+                if f"asp_name_{i}_{j}" not in st.session_state:
+                    st.session_state[f"asp_name_{i}_{j}"] = asp.get("name", "")
+                if f"asp_claim_{i}_{j}" not in st.session_state:
+                    st.session_state[f"asp_claim_{i}_{j}"] = asp.get("claim", "")
+
                 col1, col2, col3 = st.columns([3, 5, 1])
                 with col1:
-                    asp["name"] = st.text_input(
-                        f"方面 {letters[j]} 名称",
-                        value=asp.get("name", ""),
-                        key=f"asp_name_{i}_{j}",
-                    )
+                    st.text_input(f"方面 {LETTERS[j]} 名称", key=f"asp_name_{i}_{j}")
                 with col2:
-                    asp["claim"] = st.text_input(
-                        "待证命题",
-                        value=asp.get("claim", ""),
-                        key=f"asp_claim_{i}_{j}",
-                    )
+                    st.text_input("待证命题", key=f"asp_claim_{i}_{j}")
                 with col3:
                     st.write("")
                     st.write("")
                     if st.button("删除", key=f"del_asp_{i}_{j}"):
-                        continue
-                new_aspects.append(asp)
+                        action = ("del_asp", i, j)
 
             if st.button(f"＋ 添加方面", key=f"add_asp_{i}"):
-                new_aspects.append({"id": "", "name": "", "claim": ""})
-
-            layer["aspects"] = new_aspects
+                action = ("add_asp", i)
 
             col_del, _ = st.columns([1, 5])
             with col_del:
                 if st.button(f"删除第 {i+1} 层", key=f"del_layer_{i}"):
-                    continue
-        new_layers.append(layer)
-
-    scope["layers"] = new_layers
+                    action = ("del_layer", i)
 
     if st.button("＋ 添加逻辑链层"):
-        scope["layers"].append({"id": "", "name": "", "description": "", "aspects": []})
+        action = ("add_layer",)
+
+    # ── 处理结构操作 ──
+    if action:
+        _sync_widgets_to_scope(scope)
+        op = action[0]
+        if op == "add_layer":
+            scope["layers"].append({"id": "", "name": "", "description": "", "aspects": []})
+        elif op == "del_layer":
+            scope["layers"].pop(action[1])
+        elif op == "add_asp":
+            scope["layers"][action[1]]["aspects"].append({"id": "", "name": "", "claim": ""})
+        elif op == "del_asp":
+            scope["layers"][action[1]]["aspects"].pop(action[2])
+        _clear_layer_widget_keys()
         st.rerun()
 
     st.divider()
 
     if st.button("💾 保存", type="primary"):
+        _sync_widgets_to_scope(scope)
         errors = _validate(scope)
         if errors:
             for e in errors:
