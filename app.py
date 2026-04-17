@@ -20,6 +20,9 @@ MODULES = [
     ("M2 放置素材",   "m2_placement.json",       ["confirmed"]),
     ("M2.5 元数据",   "m2_5_metadata.json",      ["confirmed"]),
     ("M3 Vault骨架",  "m3_vault.json",           ["completed"]),
+    ("M4 证据提取",   "m4_evidence.json",        ["completed"]),
+    ("M5 生成报告",   "m5_reports.json",         ["completed"]),
+    ("M6 知识图谱",   "m6_canvas.json",          ["completed"]),
 ]
 
 
@@ -88,3 +91,15 @@ elif page == "M2.5 元数据":
 elif page == "M3 Vault骨架":
     from modules.m3_vault import render_m3
     render_m3()
+
+elif page == "M4 证据提取":
+    from modules.m4_evidence import render_m4
+    render_m4()
+
+elif page == "M5 生成报告":
+    from modules.m5_reports import render_m5
+    render_m5()
+
+elif page == "M6 知识图谱":
+    from modules.m6_knowledge_graph import render_m6
+    render_m6()

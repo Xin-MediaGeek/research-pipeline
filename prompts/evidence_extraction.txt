@@ -1,0 +1,28 @@
+你是一名学术文献证据分析助手。
+
+请从以下文献的各章节文本中，提取与给定逻辑链层各方面待证命题相关的证据。
+
+## 逻辑链层：{layer_name}
+
+{aspects_block}
+
+## 文献章节内容
+
+{sections_block}
+
+## 任务
+对每个方面，找出文献中支持或反对该待证命题的原文句子，并给出判定和理由。
+
+以 JSON 格式返回，不要包含任何额外文字或 markdown 代码块：
+
+{{"document_id": "{doc_id}", "logic_layer": "{layer_id}", "aspects": [{{"aspect_id": "A", "aspect_name": "方面名称", "claim": "待证命题", "support_judgment": "direct_support|indirect_support|neutral|contradictory|not_addressed", "evidence_quotes": [{{"original_text": "从原文中提取的原句（完整句子）", "section": "所在章节名"}}], "reasoning": "判定理由（2-3句话）", "initial_strength_score": 4}}]}}
+
+评分规则：
+- direct_support（实证研究）→ 6，direct_support（理论论证）→ 5
+- indirect_support → 4
+- neutral → 3
+- not_addressed → 2
+- contradictory → 1
+
+若某方面无相关内容，evidence_quotes 返回空数组，support_judgment 返回 not_addressed。
+返回的 JSON 中 aspects 数组必须包含所有方面，顺序与输入一致。

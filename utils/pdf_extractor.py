@@ -14,9 +14,83 @@ def extract_metadata(file_path: str) -> dict:
     return _empty_metadata()
 
 
-def extract_full_text(file_path: str) -> list:
-    """Phase 2: full-text extraction + segmentation."""
-    raise NotImplementedError("全文提取在第二阶段实现")
+SECTION_HEADERS = re.compile(
+    r"^\s*(abstract|introduction|background|related work|literature review|"
+    r"method(?:ology)?|experiment(?:al)?|results?|discussion|conclusion|references?)\s*$",
+    re.IGNORECASE | re.MULTILINE,
+)
+_CHUNK_CHARS = 10000   # ~2500 tokens
+_OVERLAP_CHARS = 800
+
+
+def extract_full_text(file_path: str) -> list[dict]:
+    """Return list of {section, text} dicts segmented by section or fixed chunks."""
+    ext = os.path.splitext(file_path)[1].lower()
+    if ext == ".pdf":
+        return _segment_pdf(file_path)
+    elif ext in (".md", ".txt"):
+        return _segment_text(file_path)
+    elif ext == ".docx":
+        return _segment_docx(file_path)
+    return []
+
+
+def _segment_pdf(file_path: str) -> list[dict]:
+    try:
+        import fitz
+    except ImportError:
+        return []
+    try:
+        doc = fitz.open(file_path)
+        full_text = "\n".join(page.get_text() for page in doc)
+        doc.close()
+        return _split_into_sections(full_text)
+    except Exception:
+        return []
+
+
+def _segment_text(file_path: str) -> list[dict]:
+    try:
+        with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
+            return _split_into_sections(f.read())
+    except Exception:
+        return []
+
+
+def _segment_docx(file_path: str) -> list[dict]:
+    try:
+        from docx import Document
+        doc = Document(file_path)
+        text = "\n".join(p.text for p in doc.paragraphs)
+        return _split_into_sections(text)
+    except Exception:
+        return []
+
+
+def _split_into_sections(text: str) -> list[dict]:
+    parts = SECTION_HEADERS.split(text)
+    if len(parts) <= 1:
+        return _fixed_chunks(text)
+    segments = []
+    # parts alternates: [pre-text, header, body, header, body, ...]
+    for i in range(1, len(parts) - 1, 2):
+        header = parts[i].strip().title()
+        body = parts[i + 1].strip()
+        if body:
+            segments.append({"section": header, "text": body})
+    return segments if segments else _fixed_chunks(text)
+
+
+def _fixed_chunks(text: str) -> list[dict]:
+    chunks = []
+    start = 0
+    idx = 0
+    while start < len(text):
+        end = start + _CHUNK_CHARS
+        chunks.append({"section": f"Chunk_{idx}", "text": text[start:end]})
+        start = end - _OVERLAP_CHARS
+        idx += 1
+    return chunks
 
 
 def _empty_metadata() -> dict:
