@@ -1,6 +1,7 @@
 ﻿.env
 checkpoints/
 pdfs/
+vault/
 __pycache__/
 *.pyc
 .streamlit/
