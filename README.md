@@ -2,30 +2,69 @@
 
 A multi-step research feasibility assessment pipeline built with Streamlit. Given a research direction, the pipeline screens literature, extracts evidence, and generates a structured feasibility report.
 
+[中文说明 README_zh.md](README_zh.md)
+
+---
+
 ## Requirements
 
 - Python 3.9+
-- A [DeepSeek API key](https://platform.deepseek.com/)
+- A [DeepSeek API key](https://platform.deepseek.com/) (free tier available)
 
-## Setup
+---
+
+## Quick Start (Download ZIP)
+
+If you are not familiar with Git, you can download and run the app without installing Git.
+
+**Step 1 — Download the project**
+
+Click the green **Code** button on this page → **Download ZIP** → unzip to a folder of your choice.
+
+**Step 2 — Install Python**
+
+Download and install Python 3.9 or later from [python.org](https://www.python.org/downloads/).
+During installation, check **"Add Python to PATH"**.
+
+**Step 3 — Open a terminal in the project folder**
+
+On Windows: open the unzipped folder, click the address bar, type `cmd`, and press Enter.
+
+**Step 4 — Install dependencies**
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-
-# 2. Install dependencies
 pip install -r requirements.txt
+```
 
-# 3. Configure API keys
-cp .env.example .env
-# Open .env and fill in your API keys
+**Step 5 — Configure your API key**
 
-# 4. Start the app
+In the project folder, find `.env.example`. Make a copy of it, rename the copy to `.env`, then open it with Notepad and fill in your DeepSeek API key:
+
+```
+DEEPSEEK_API_KEY=your_key_here
+```
+
+**Step 6 — Start the app**
+
+```bash
 streamlit run app.py
 ```
 
-The app will open at `http://localhost:8501`.
+The app will open automatically in your browser at `http://localhost:8501`.
+
+---
+
+## Setup via Git (for developers)
+
+```bash
+git clone https://github.com/Xin-MediaGeek/research-pipeline.git
+cd research-pipeline
+pip install -r requirements.txt
+cp .env.example .env   # then fill in your API keys
+streamlit run app.py
+```
+
+---
 
 ## Pipeline Modules
 
@@ -37,7 +76,19 @@ The app will open at `http://localhost:8501`.
 | M3 | PDF download |
 | M4 | Evidence extraction |
 | M5 | Feasibility assessment |
-| M6 | Report generation |
+| M6 | Report & knowledge graph generation |
+
+---
+
+## API Keys
+
+| Key | Required | Purpose |
+|-----|----------|---------|
+| `DEEPSEEK_API_KEY` | Yes | All LLM calls |
+| `ANTHROPIC_API_KEY` | No | Only if switching to Anthropic models in `config.yaml` |
+| `SEMANTIC_SCHOLAR_API_KEY` | No | Higher rate limits for Semantic Scholar |
+
+---
 
 ## Configuration
 
@@ -46,11 +97,3 @@ Edit `config.yaml` to change:
 - Obsidian vault path
 - Search database settings
 - Deduplication threshold
-
-## API Keys
-
-| Key | Required | Purpose |
-|-----|----------|---------|
-| `DEEPSEEK_API_KEY` | Yes | All LLM calls |
-| `ANTHROPIC_API_KEY` | No | Only if switching to Anthropic models |
-| `SEMANTIC_SCHOLAR_API_KEY` | No | Higher rate limits for Semantic Scholar |
