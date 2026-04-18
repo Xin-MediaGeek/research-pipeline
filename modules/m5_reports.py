@@ -20,6 +20,56 @@ def _load_scope():
         return json.load(f)
 
 
+def _load_matrix() -> dict:
+    if not os.path.exists(MATRIX_FILE):
+        return {}
+    with open(MATRIX_FILE, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _build_evidence_context(layer_id: str, aspects: list, matrix: dict) -> str:
+    """从 M4 矩阵提取该层的定量证据摘要，注入 M5 prompt。"""
+    lines = []
+    for asp in aspects:
+        letter = asp.get("id", "")
+        asp_name = asp.get("name", "")
+        asp_full = f"{layer_id}-{letter}"
+        counts = {"direct_support": 0, "indirect_support": 0, "neutral": 0, "contradictory": 0}
+        scores = []
+        excerpts = []
+
+        for paper_id, paper_data in matrix.items():
+            layer_data = paper_data.get(layer_id, {})
+            extraction = layer_data.get("extraction", {})
+            for ev in extraction.get("aspects", []):
+                if ev.get("aspect_id") != letter:
+                    continue
+                judgment = ev.get("support_judgment", "not_addressed")
+                if judgment in counts:
+                    counts[judgment] += 1
+                score = layer_data.get("human_corrections", {}).get(
+                    asp_full, ev.get("initial_strength_score", 0)
+                )
+                if isinstance(score, (int, float)) and score > 0:
+                    scores.append(score)
+                finding = ev.get("key_finding", "")
+                if score >= 4 and finding:
+                    excerpts.append(f"  - （强度{score}，{judgment}）{finding[:120]}")
+
+        avg_score = round(sum(scores) / len(scores), 1) if scores else 0
+        lines.append(f"**{asp_full}·{asp_name}**")
+        lines.append(
+            f"  直接支持:{counts['direct_support']} | 间接支持:{counts['indirect_support']}"
+            f" | 中立:{counts['neutral']} | 矛盾:{counts['contradictory']} | 评分均值:{avg_score}"
+        )
+        if excerpts:
+            lines.append("  关键发现摘录（强度≥4）：")
+            lines.extend(excerpts[:3])
+        lines.append("")
+
+    return "\n".join(lines) if lines else "（暂无证据数据）"
+
+
 def _load_prompt(name):
     path = os.path.join("prompts", f"{name}.txt")
     with open(path, "r", encoding="utf-8") as f:
@@ -56,6 +106,7 @@ def render_m5():
     config = load_config()
     vault_path = config["paths"]["vault"]
     layers = scope.get("layers", [])
+    matrix = _load_matrix()
     cp = load_checkpoint(CHECKPOINT)
     payload = cp.get("payload", {"layers_done": [], "full_report_done": False})
 
@@ -80,7 +131,13 @@ def render_m5():
                     st.error(f"找不到逻辑链文档：{layer_id}_{layer_name}.md")
                 else:
                     with st.spinner(f"正在生成 {layer_id} 报告…"):
-                        prompt = _load_prompt("layer_report").format(layer_doc_content=layer_doc)
+                        evidence_context = _build_evidence_context(
+                            layer_id, layer.get("aspects", []), matrix
+                        )
+                        prompt = _load_prompt("layer_report").format(
+                            layer_doc_content=layer_doc,
+                            evidence_context=evidence_context,
+                        )
                         report_body = call_llm("m5_report", prompt)
                         full_content = f"# {layer_id}: {layer_name} — 逻辑评估报告\n\n{report_body}"
                         write_report_doc(vault_path, report_file, full_content)
@@ -114,7 +171,7 @@ def render_m5():
                     lname = layer.get("name", "")
                     rpath = os.path.join(vault_path, "报告", f"{lid}_评估报告.md")
                     content = _read_file(rpath)
-                    summaries_parts.append(f"## {lid}: {lname}\n{content[:2000]}")
+                    summaries_parts.append(f"## {lid}: {lname}\n{content}")
                 layer_summaries = "\n\n".join(summaries_parts)
 
                 with st.spinner("正在生成全逻辑链报告…"):

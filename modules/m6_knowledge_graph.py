@@ -5,7 +5,7 @@ import subprocess
 import streamlit as st
 
 from utils.api_clients import load_config
-from utils.canvas_generator import generate_layer_canvas
+from utils.canvas_generator import generate_layer_canvas, generate_overview_canvas
 from utils.checkpoint import load_checkpoint, save_checkpoint
 
 CHECKPOINT = "checkpoints/m6_canvas.json"
@@ -86,6 +86,24 @@ def render_m6():
             st.rerun()
 
     st.divider()
+    st.subheader("跨层总览图")
+    overview_fname = "全逻辑链总览.canvas"
+    overview_exists = os.path.isfile(os.path.join(vault_path, overview_fname))
+    col_ov_label, col_ov_btn, col_ov_status = st.columns([5, 2, 1])
+    col_ov_label.markdown("**全逻辑链总览**（各层论证状态 + 逻辑依赖链）")
+    col_ov_status.markdown("✅" if overview_exists else "⏳")
+    if col_ov_btn.button("生成总览 Canvas", key="canvas_overview"):
+        fname = generate_overview_canvas(
+            vault_path, layers, scope.get("research_direction", "")
+        )
+        if fname not in generated:
+            generated.append(fname)
+        payload["canvas_files"] = generated
+        save_checkpoint(CHECKPOINT, {"status": "in_progress", "payload": payload})
+        st.success(f"已生成：`{fname}`")
+        st.rerun()
+
+    st.divider()
 
     col_all, col_done = st.columns(2)
 
@@ -95,10 +113,15 @@ def render_m6():
                 fname = generate_layer_canvas(vault_path, layer, matrix)
                 if fname not in generated:
                     generated.append(fname)
+            overview_fname = generate_overview_canvas(
+                vault_path, layers, scope.get("research_direction", "")
+            )
+            if overview_fname not in generated:
+                generated.append(overview_fname)
             payload["canvas_files"] = generated
             save_checkpoint(CHECKPOINT, {"status": "completed", "payload": payload})
             _auto_commit("M6: 生成知识图谱 Canvas 文件")
-            st.success(f"已生成 {len(layers)} 个 Canvas 文件！")
+            st.success(f"已生成 {len(layers)} 个层 Canvas + 全逻辑链总览图！")
             st.rerun()
 
     with col_done:
