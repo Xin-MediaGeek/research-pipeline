@@ -2,6 +2,7 @@
 checkpoints/
 pdfs/
 vault/
+素材箱/
 __pycache__/
 *.pyc
 .streamlit/
