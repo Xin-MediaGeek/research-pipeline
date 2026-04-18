@@ -70,13 +70,14 @@ streamlit run app.py
 
 | Module | Purpose |
 |--------|---------|
-| M0 | Set literature search criteria |
-| M1 | Generate feasibility logic chain |
-| M2 | Literature search across databases |
-| M3 | PDF download |
-| M4 | Evidence extraction |
-| M5 | Feasibility assessment |
-| M6 | Report & knowledge graph generation |
+| M0 | Define research direction, logic layers, and per-layer claims |
+| M1 | Create materials directory structure (`./素材箱/`) |
+| M2 | Organize PDFs/docs into aspect folders |
+| M2.5 | Auto-extract paper metadata (title, authors, year, DOI) |
+| M3 | Generate Obsidian vault skeleton |
+| M4 | Screen abstracts → extract evidence → score evidence strength |
+| M5 | Generate per-layer assessment reports + full synthesis report |
+| M6 | Build Obsidian Canvas knowledge graphs |
 
 ---
 
@@ -84,16 +85,17 @@ streamlit run app.py
 
 | Key | Required | Purpose |
 |-----|----------|---------|
-| `DEEPSEEK_API_KEY` | Yes | All LLM calls |
-| `ANTHROPIC_API_KEY` | No | Only if switching to Anthropic models in `config.yaml` |
-| `SEMANTIC_SCHOLAR_API_KEY` | No | Higher rate limits for Semantic Scholar |
+| `DEEPSEEK_API_KEY` | **Yes** | M0–M4 LLM calls (screening, extraction) |
+| `ANTHROPIC_API_KEY` | **Yes** | M5 report generation — the pipeline will fail at M5 without this |
+
+> **Note:** M5 uses Anthropic exclusively for higher-quality reasoning. It is the most expensive step.
+> All other modules use DeepSeek only and never touch the Anthropic key.
 
 ---
 
 ## Configuration
 
 Edit `config.yaml` to change:
-- LLM provider and model (`workhorse` / `reasoning`)
-- Obsidian vault path
-- Search database settings
-- Deduplication threshold
+- LLM models (`workhorse` for screening, `reasoning` for extraction, `m5_report` for Anthropic reports)
+- Obsidian vault path (`paths.vault`)
+- Git auto-commit toggle

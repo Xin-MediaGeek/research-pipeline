@@ -70,13 +70,14 @@ streamlit run app.py
 
 | 模块 | 功能 |
 |------|------|
-| M0 | 设置文献检索条件 |
-| M1 | 生成可行性逻辑链 |
-| M2 | 跨数据库文献检索 |
-| M3 | PDF 下载 |
-| M4 | 证据提取 |
-| M5 | 可行性评估 |
-| M6 | 报告与知识图谱生成 |
+| M0 | 定义研究方向、逻辑层级与各层断言 |
+| M1 | 创建素材目录结构（`./素材箱/`） |
+| M2 | 将 PDF/文档整理到对应方面文件夹 |
+| M2.5 | 自动提取文献元数据（标题、作者、年份、DOI） |
+| M3 | 生成 Obsidian Vault 骨架 |
+| M4 | 筛选摘要 → 提取证据 → 人工评分证据强度 |
+| M5 | 生成各层逻辑评估报告 + 全逻辑链综合报告 |
+| M6 | 生成 Obsidian Canvas 知识图谱 |
 
 ---
 
@@ -84,16 +85,16 @@ streamlit run app.py
 
 | Key | 是否必须 | 用途 |
 |-----|----------|------|
-| `DEEPSEEK_API_KEY` | 是 | 所有 LLM 调用 |
-| `ANTHROPIC_API_KEY` | 否 | 仅在 `config.yaml` 中切换为 Anthropic 模型时需要 |
-| `SEMANTIC_SCHOLAR_API_KEY` | 否 | 提高 Semantic Scholar 的请求频率上限 |
+| `DEEPSEEK_API_KEY` | **必须** | M0–M4 的所有 LLM 调用（筛选、提取） |
+| `ANTHROPIC_API_KEY` | **必须** | M5 报告生成专用——缺少此 Key 时 M5 步骤将直接报错 |
+
+> **说明：** M5 独占 Anthropic，是整个流水线中成本最高的步骤，其他所有模块均只使用 DeepSeek，不会触碰 Anthropic Key。
 
 ---
 
 ## 高级配置
 
 编辑 `config.yaml` 可调整：
-- LLM 提供商与模型（`workhorse` / `reasoning` 两个角色）
-- Obsidian 笔记库路径
-- 文献数据库开关与参数
-- 去重相似度阈值
+- LLM 模型（`workhorse` 用于筛选，`reasoning` 用于提取，`m5_report` 为 Anthropic 报告专用）
+- Obsidian 笔记库路径（`paths.vault`）
+- Git 自动提交开关
